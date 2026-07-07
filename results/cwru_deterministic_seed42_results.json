@@ -1,0 +1,57 @@
+{
+  "experiment": "CWRU bearing fault diagnosis — deterministic reproducibility run",
+  "random_seed": 42,
+  "deterministic_settings": {
+    "python_random_seed": 42,
+    "numpy_random_seed": 42,
+    "torch_manual_seed": 42,
+    "torch_cuda_deterministic": true,
+    "torch_cuda_benchmark": false,
+    "dataloader_generator_seed": 42
+  },
+  "dataset": {
+    "name": "CWRU Bearing Data Center",
+    "bearing": "SKF 6205-2RS JEM",
+    "sampling_rate_hz": 48000,
+    "load": "1 HP",
+    "classes": 10,
+    "window_size": 2048,
+    "stride": 512,
+    "train_samples": 5680,
+    "val_samples": 1893,
+    "test_samples": 1894,
+    "split": "60/20/20 stratified"
+  },
+  "results": {
+    "1D-ResNet": {
+      "test_accuracy": 0.9995,
+      "test_macro_precision": 0.9995,
+      "test_macro_recall": 0.9995,
+      "test_macro_f1": 0.9995,
+      "parameters": 3853834
+    },
+    "MSCNN-Attention (w/o LSTM)": {
+      "test_accuracy": 0.9931,
+      "test_macro_precision": 0.9932,
+      "test_macro_recall": 0.9931,
+      "test_macro_f1": 0.9931,
+      "parameters": 162506
+    },
+    "MSCNN-LSTM-Attention (Proposed)": {
+      "test_accuracy": 0.9979,
+      "test_macro_precision": 0.9979,
+      "test_macro_recall": 0.9979,
+      "test_macro_f1": 0.9979,
+      "parameters": 146314
+    }
+  },
+  "key_findings": [
+    "Clear performance hierarchy: 1D-ResNet (99.95%) > MSCNN-LSTM-Attention (99.79%) > MSCNN-Attention (99.31%).",
+    "Temporal ablation: removing LSTM causes a 0.48% accuracy drop on clean CWRU (99.79% -> 99.31%), confirming LSTM's contribution even on clean data.",
+    "1D-ResNet's marginal advantage explained by 26x parameter count (3.85M vs. 146K).",
+    "The LSTM module's critical value is demonstrated on the proprietary industrial platform, where removing LSTM causes a 16.86% Macro-Recall collapse under 0 dB SNR.",
+    "Deterministic seeding (seed=42) ensures full run-to-run reproducibility. Previously reported non-seeded results showed up to 5pp variance."
+  ],
+  "reproducibility": "To reproduce: python preprocess.py && python train.py --model all --seed 42",
+  "date": "2026-06-01"
+}

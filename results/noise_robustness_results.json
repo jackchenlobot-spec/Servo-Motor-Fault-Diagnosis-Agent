@@ -1,0 +1,102 @@
+{
+  "clean": {
+    "1D-ResNet": {
+      "accuracy": 1.0,
+      "macro_p": 1.0,
+      "macro_r": 1.0,
+      "macro_f1": 1.0
+    },
+    "MSCNN-Attention (w/o LSTM)": {
+      "accuracy": 1.0,
+      "macro_p": 1.0,
+      "macro_r": 1.0,
+      "macro_f1": 1.0
+    },
+    "MSCNN-LSTM-Attention (Ours)": {
+      "accuracy": 0.9984,
+      "macro_p": 0.9984,
+      "macro_r": 0.9984,
+      "macro_f1": 0.9984
+    }
+  },
+  "SNR_10dB": {
+    "1D-ResNet": {
+      "accuracy": 0.4203,
+      "macro_p": 0.3913,
+      "macro_r": 0.42,
+      "macro_f1": 0.3148
+    },
+    "MSCNN-Attention (w/o LSTM)": {
+      "accuracy": 0.4002,
+      "macro_p": 0.2255,
+      "macro_r": 0.3989,
+      "macro_f1": 0.2704
+    },
+    "MSCNN-LSTM-Attention (Ours)": {
+      "accuracy": 0.2001,
+      "macro_p": 0.1102,
+      "macro_r": 0.2,
+      "macro_f1": 0.1238
+    }
+  },
+  "SNR_5dB": {
+    "1D-ResNet": {
+      "accuracy": 0.3004,
+      "macro_p": 0.0959,
+      "macro_r": 0.3,
+      "macro_f1": 0.1438
+    },
+    "MSCNN-Attention (w/o LSTM)": {
+      "accuracy": 0.34,
+      "macro_p": 0.1803,
+      "macro_r": 0.3387,
+      "macro_f1": 0.2177
+    },
+    "MSCNN-LSTM-Attention (Ours)": {
+      "accuracy": 0.1045,
+      "macro_p": 0.1138,
+      "macro_r": 0.1037,
+      "macro_f1": 0.0314
+    }
+  },
+  "SNR_0dB": {
+    "1D-ResNet": {
+      "accuracy": 0.283,
+      "macro_p": 0.0958,
+      "macro_r": 0.2827,
+      "macro_f1": 0.1399
+    },
+    "MSCNN-Attention (w/o LSTM)": {
+      "accuracy": 0.1679,
+      "macro_p": 0.1372,
+      "macro_r": 0.1667,
+      "macro_f1": 0.0955
+    },
+    "MSCNN-LSTM-Attention (Ours)": {
+      "accuracy": 0.1008,
+      "macro_p": 0.0143,
+      "macro_r": 0.1,
+      "macro_f1": 0.025
+    }
+  },
+  "SNR_-5dB": {
+    "1D-ResNet": {
+      "accuracy": 0.1948,
+      "macro_p": 0.1123,
+      "macro_r": 0.1952,
+      "macro_f1": 0.1194
+    },
+    "MSCNN-Attention (w/o LSTM)": {
+      "accuracy": 0.123,
+      "macro_p": 0.0481,
+      "macro_r": 0.1221,
+      "macro_f1": 0.0495
+    },
+    "MSCNN-LSTM-Attention (Ours)": {
+      "accuracy": 0.142,
+      "macro_p": 0.0273,
+      "macro_r": 0.1413,
+      "macro_f1": 0.0452
+    }
+  }
+}

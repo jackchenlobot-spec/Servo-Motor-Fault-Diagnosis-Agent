@@ -1,0 +1,14 @@
+{
+  "perception": {
+    "accuracy": 0.9963,
+    "macro_f1": 0.9963
+  },
+  "pcvr_signal_based": 0.4144,
+  "ceea": {
+    "ceea": 0.003695881731784583,
+    "accuracy": 0.9963041182682154,
+    "total_errors": 7,
+    "causal_errors": 7,
+    "plausible_errors": 0
+  }
+}

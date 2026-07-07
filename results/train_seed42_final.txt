@@ -1,0 +1,149 @@
+Device: cpu
+Random seed: 42  (deterministic mode ON)
+
+==================================================
+Training: 1d_resnet
+Parameters: 3,853,834
+==================================================
+Epoch  1/40 | Train Loss=0.3482 Acc=0.8644 | Val Loss=0.4076 Acc=0.8399 F1=0.8325 | Time=36.2s
+Epoch  2/40 | Train Loss=0.0501 Acc=0.9835 | Val Loss=1.3389 Acc=0.6667 F1=0.6298 | Time=35.4s
+Epoch  3/40 | Train Loss=0.0415 Acc=0.9849 | Val Loss=0.0165 Acc=0.9974 F1=0.9973 | Time=35.0s
+Epoch  4/40 | Train Loss=0.0276 Acc=0.9903 | Val Loss=0.0722 Acc=0.9657 F1=0.9644 | Time=35.2s
+Epoch  5/40 | Train Loss=0.0223 Acc=0.9919 | Val Loss=0.0079 Acc=0.9968 F1=0.9968 | Time=34.5s
+Epoch  6/40 | Train Loss=0.0087 Acc=0.9982 | Val Loss=0.0074 Acc=0.9979 F1=0.9979 | Time=36.1s
+Epoch  7/40 | Train Loss=0.0096 Acc=0.9968 | Val Loss=0.0302 Acc=0.9889 F1=0.9889 | Time=35.1s
+Epoch  8/40 | Train Loss=0.0243 Acc=0.9905 | Val Loss=0.3776 Acc=0.8854 F1=0.8762 | Time=36.3s
+Epoch  9/40 | Train Loss=0.0166 Acc=0.9940 | Val Loss=0.0032 Acc=1.0000 F1=1.0000 | Time=34.9s
+Epoch 10/40 | Train Loss=0.0030 Acc=0.9995 | Val Loss=0.0060 Acc=0.9968 F1=0.9968 | Time=35.5s
+Epoch 11/40 | Train Loss=0.0025 Acc=0.9993 | Val Loss=0.0012 Acc=1.0000 F1=1.0000 | Time=35.5s
+Epoch 12/40 | Train Loss=0.0014 Acc=1.0000 | Val Loss=0.0030 Acc=0.9989 F1=0.9989 | Time=35.3s
+Epoch 13/40 | Train Loss=0.0016 Acc=0.9998 | Val Loss=0.0098 Acc=0.9958 F1=0.9958 | Time=34.8s
+Epoch 14/40 | Train Loss=0.0010 Acc=1.0000 | Val Loss=0.0012 Acc=1.0000 F1=1.0000 | Time=34.7s
+Epoch 15/40 | Train Loss=0.0014 Acc=0.9998 | Val Loss=0.0015 Acc=1.0000 F1=1.0000 | Time=34.6s
+Epoch 16/40 | Train Loss=0.0036 Acc=0.9988 | Val Loss=0.0029 Acc=1.0000 F1=1.0000 | Time=35.2s
+Epoch 17/40 | Train Loss=0.0031 Acc=0.9993 | Val Loss=0.0158 Acc=0.9937 F1=0.9937 | Time=35.7s
+Epoch 18/40 | Train Loss=0.0014 Acc=1.0000 | Val Loss=0.0013 Acc=0.9995 F1=0.9995 | Time=35.1s
+Epoch 19/40 | Train Loss=0.0007 Acc=1.0000 | Val Loss=0.0012 Acc=1.0000 F1=1.0000 | Time=35.0s
+Epoch 20/40 | Train Loss=0.0021 Acc=0.9991 | Val Loss=0.0124 Acc=0.9952 F1=0.9952 | Time=36.2s
+Epoch 21/40 | Train Loss=0.0061 Acc=0.9988 | Val Loss=0.0040 Acc=0.9984 F1=0.9984 | Time=35.3s
+Epoch 22/40 | Train Loss=0.0024 Acc=0.9995 | Val Loss=0.0019 Acc=0.9995 F1=0.9995 | Time=34.9s
+Epoch 23/40 | Train Loss=0.0009 Acc=1.0000 | Val Loss=0.0019 Acc=0.9984 F1=0.9984 | Time=35.1s
+Epoch 24/40 | Train Loss=0.0007 Acc=1.0000 | Val Loss=0.0015 Acc=1.0000 F1=1.0000 | Time=35.0s
+Epoch 25/40 | Train Loss=0.0006 Acc=1.0000 | Val Loss=0.0006 Acc=1.0000 F1=1.0000 | Time=35.5s
+Epoch 26/40 | Train Loss=0.0004 Acc=1.0000 | Val Loss=0.0019 Acc=0.9989 F1=0.9989 | Time=36.8s
+Epoch 27/40 | Train Loss=0.0009 Acc=1.0000 | Val Loss=0.0015 Acc=0.9989 F1=0.9989 | Time=36.8s
+Epoch 28/40 | Train Loss=0.0004 Acc=1.0000 | Val Loss=0.0009 Acc=1.0000 F1=1.0000 | Time=36.2s
+Epoch 29/40 | Train Loss=0.0004 Acc=1.0000 | Val Loss=0.0009 Acc=1.0000 F1=1.0000 | Time=36.3s
+Epoch 30/40 | Train Loss=0.0003 Acc=1.0000 | Val Loss=0.0011 Acc=1.0000 F1=1.0000 | Time=36.7s
+Epoch 31/40 | Train Loss=0.0003 Acc=1.0000 | Val Loss=0.0006 Acc=1.0000 F1=1.0000 | Time=35.7s
+Epoch 32/40 | Train Loss=0.0005 Acc=1.0000 | Val Loss=0.0010 Acc=1.0000 F1=1.0000 | Time=35.1s
+Epoch 33/40 | Train Loss=0.0004 Acc=1.0000 | Val Loss=0.0008 Acc=1.0000 F1=1.0000 | Time=35.7s
+Epoch 34/40 | Train Loss=0.0004 Acc=1.0000 | Val Loss=0.0008 Acc=1.0000 F1=1.0000 | Time=35.5s
+Epoch 35/40 | Train Loss=0.0003 Acc=1.0000 | Val Loss=0.0007 Acc=1.0000 F1=1.0000 | Time=34.7s
+Epoch 36/40 | Train Loss=0.0006 Acc=1.0000 | Val Loss=0.0019 Acc=0.9989 F1=0.9989 | Time=34.1s
+Epoch 37/40 | Train Loss=0.0004 Acc=1.0000 | Val Loss=0.0008 Acc=1.0000 F1=1.0000 | Time=33.7s
+Epoch 38/40 | Train Loss=0.0004 Acc=1.0000 | Val Loss=0.0008 Acc=1.0000 F1=1.0000 | Time=34.4s
+Epoch 39/40 | Train Loss=0.0005 Acc=1.0000 | Val Loss=0.0007 Acc=1.0000 F1=1.0000 | Time=34.4s
+Epoch 40/40 | Train Loss=0.0003 Acc=1.0000 | Val Loss=0.0007 Acc=1.0000 F1=1.0000 | Time=34.7s
+Best: Test Acc=0.9995 P=0.9995 R=0.9995 F1=0.9995
+Checkpoint saved to E:\eswa\opensource\checkpoints\1d_resnet_best.pth
+
+==================================================
+Training: mscnn_attention
+Parameters: 162,506
+==================================================
+Epoch  1/40 | Train Loss=1.3061 Acc=0.5308 | Val Loss=0.5810 Acc=0.8410 F1=0.8483 | Time=30.1s
+Epoch  2/40 | Train Loss=0.3338 Acc=0.8636 | Val Loss=0.2227 Acc=0.8970 F1=0.8850 | Time=30.6s
+Epoch  3/40 | Train Loss=0.1919 Acc=0.9005 | Val Loss=0.1657 Acc=0.8975 F1=0.8665 | Time=29.0s
+Epoch  4/40 | Train Loss=0.1631 Acc=0.9178 | Val Loss=0.1955 Acc=0.8833 F1=0.8528 | Time=28.7s
+Epoch  5/40 | Train Loss=0.1394 Acc=0.9340 | Val Loss=0.0992 Acc=0.9683 F1=0.9683 | Time=29.1s
+Epoch  6/40 | Train Loss=0.0903 Acc=0.9658 | Val Loss=0.0770 Acc=0.9794 F1=0.9794 | Time=28.0s
+Epoch  7/40 | Train Loss=0.0841 Acc=0.9655 | Val Loss=0.0560 Acc=0.9836 F1=0.9836 | Time=27.8s
+Epoch  8/40 | Train Loss=0.0728 Acc=0.9718 | Val Loss=0.0453 Acc=0.9905 F1=0.9905 | Time=27.8s
+Epoch  9/40 | Train Loss=0.0755 Acc=0.9685 | Val Loss=0.0703 Acc=0.9720 F1=0.9718 | Time=27.8s
+Epoch 10/40 | Train Loss=0.0849 Acc=0.9646 | Val Loss=0.0509 Acc=0.9810 F1=0.9809 | Time=28.0s
+Epoch 11/40 | Train Loss=0.0615 Acc=0.9754 | Val Loss=0.0413 Acc=0.9868 F1=0.9868 | Time=28.7s
+Epoch 12/40 | Train Loss=0.0457 Acc=0.9827 | Val Loss=0.0246 Acc=0.9947 F1=0.9947 | Time=28.9s
+Epoch 13/40 | Train Loss=0.0504 Acc=0.9813 | Val Loss=0.0418 Acc=0.9847 F1=0.9847 | Time=28.4s
+Epoch 14/40 | Train Loss=0.0375 Acc=0.9868 | Val Loss=0.0196 Acc=0.9958 F1=0.9958 | Time=29.0s
+Epoch 15/40 | Train Loss=0.0438 Acc=0.9840 | Val Loss=0.0204 Acc=0.9958 F1=0.9958 | Time=28.6s
+Epoch 16/40 | Train Loss=0.0308 Acc=0.9882 | Val Loss=0.0189 Acc=0.9947 F1=0.9947 | Time=28.5s
+Epoch 17/40 | Train Loss=0.0347 Acc=0.9880 | Val Loss=0.0145 Acc=0.9968 F1=0.9968 | Time=28.4s
+Epoch 18/40 | Train Loss=0.0265 Acc=0.9908 | Val Loss=0.0176 Acc=0.9937 F1=0.9937 | Time=28.6s
+Epoch 19/40 | Train Loss=0.0256 Acc=0.9908 | Val Loss=0.0138 Acc=0.9963 F1=0.9963 | Time=28.7s
+Epoch 20/40 | Train Loss=0.0314 Acc=0.9873 | Val Loss=0.0149 Acc=0.9952 F1=0.9952 | Time=28.5s
+Epoch 21/40 | Train Loss=0.0258 Acc=0.9903 | Val Loss=0.0107 Acc=1.0000 F1=1.0000 | Time=29.1s
+Epoch 22/40 | Train Loss=0.0171 Acc=0.9940 | Val Loss=0.0090 Acc=1.0000 F1=1.0000 | Time=30.6s
+Epoch 23/40 | Train Loss=0.0190 Acc=0.9937 | Val Loss=0.0147 Acc=0.9952 F1=0.9952 | Time=28.2s
+Epoch 24/40 | Train Loss=0.0301 Acc=0.9901 | Val Loss=0.0246 Acc=0.9905 F1=0.9905 | Time=29.1s
+Epoch 25/40 | Train Loss=0.0302 Acc=0.9887 | Val Loss=0.0153 Acc=0.9968 F1=0.9968 | Time=29.4s
+Epoch 26/40 | Train Loss=0.0224 Acc=0.9912 | Val Loss=0.0252 Acc=0.9873 F1=0.9873 | Time=28.4s
+Epoch 27/40 | Train Loss=0.0290 Acc=0.9887 | Val Loss=0.0078 Acc=1.0000 F1=1.0000 | Time=28.4s
+Epoch 28/40 | Train Loss=0.0152 Acc=0.9949 | Val Loss=0.0075 Acc=1.0000 F1=1.0000 | Time=28.6s
+Epoch 29/40 | Train Loss=0.0204 Acc=0.9921 | Val Loss=0.0077 Acc=1.0000 F1=1.0000 | Time=29.1s
+Epoch 30/40 | Train Loss=0.0139 Acc=0.9942 | Val Loss=0.0078 Acc=0.9979 F1=0.9979 | Time=30.1s
+Epoch 31/40 | Train Loss=0.0130 Acc=0.9967 | Val Loss=0.0074 Acc=0.9995 F1=0.9995 | Time=28.8s
+Epoch 32/40 | Train Loss=0.0135 Acc=0.9951 | Val Loss=0.0076 Acc=0.9979 F1=0.9979 | Time=29.2s
+Epoch 33/40 | Train Loss=0.0122 Acc=0.9965 | Val Loss=0.0068 Acc=0.9989 F1=0.9989 | Time=30.0s
+Epoch 34/40 | Train Loss=0.0180 Acc=0.9935 | Val Loss=0.0099 Acc=0.9974 F1=0.9974 | Time=29.6s
+Epoch 35/40 | Train Loss=0.0125 Acc=0.9960 | Val Loss=0.0069 Acc=0.9995 F1=0.9995 | Time=29.5s
+Epoch 36/40 | Train Loss=0.0121 Acc=0.9958 | Val Loss=0.0064 Acc=1.0000 F1=1.0000 | Time=29.5s
+Epoch 37/40 | Train Loss=0.0133 Acc=0.9958 | Val Loss=0.0069 Acc=0.9995 F1=0.9995 | Time=29.4s
+Epoch 38/40 | Train Loss=0.0110 Acc=0.9956 | Val Loss=0.0075 Acc=0.9979 F1=0.9979 | Time=29.5s
+Epoch 39/40 | Train Loss=0.0135 Acc=0.9949 | Val Loss=0.0070 Acc=0.9979 F1=0.9979 | Time=29.6s
+Epoch 40/40 | Train Loss=0.0117 Acc=0.9963 | Val Loss=0.0075 Acc=0.9979 F1=0.9979 | Time=29.4s
+Best: Test Acc=0.9931 P=0.9932 R=0.9931 F1=0.9931
+Checkpoint saved to E:\eswa\opensource\checkpoints\mscnn_attention_best.pth
+
+==================================================
+Training: mscnn_lstm_attn
+Parameters: 146,314
+==================================================
+Epoch  1/40 | Train Loss=1.7016 Acc=0.3715 | Val Loss=1.0342 Acc=0.5446 F1=0.4813 | Time=18.5s
+Epoch  2/40 | Train Loss=0.5325 Acc=0.7914 | Val Loss=0.3635 Acc=0.8442 F1=0.8155 | Time=18.6s
+Epoch  3/40 | Train Loss=0.3178 Acc=0.8593 | Val Loss=0.1873 Acc=0.8912 F1=0.8559 | Time=18.5s
+Epoch  4/40 | Train Loss=0.2702 Acc=0.8764 | Val Loss=0.1679 Acc=0.9466 F1=0.9451 | Time=18.5s
+Epoch  5/40 | Train Loss=0.1825 Acc=0.9287 | Val Loss=0.1145 Acc=0.9498 F1=0.9484 | Time=18.5s
+Epoch  6/40 | Train Loss=0.1548 Acc=0.9333 | Val Loss=0.1235 Acc=0.9356 F1=0.9318 | Time=18.6s
+Epoch  7/40 | Train Loss=0.1073 Acc=0.9613 | Val Loss=0.0773 Acc=0.9709 F1=0.9709 | Time=18.5s
+Epoch  8/40 | Train Loss=0.1045 Acc=0.9636 | Val Loss=0.0476 Acc=0.9805 F1=0.9802 | Time=18.5s
+Epoch  9/40 | Train Loss=0.1012 Acc=0.9637 | Val Loss=0.0399 Acc=0.9900 F1=0.9900 | Time=18.5s
+Epoch 10/40 | Train Loss=0.0805 Acc=0.9710 | Val Loss=0.0295 Acc=0.9931 F1=0.9931 | Time=18.6s
+Epoch 11/40 | Train Loss=0.0653 Acc=0.9787 | Val Loss=0.0274 Acc=0.9937 F1=0.9937 | Time=18.5s
+Epoch 12/40 | Train Loss=0.0632 Acc=0.9771 | Val Loss=0.0552 Acc=0.9773 F1=0.9772 | Time=18.4s
+Epoch 13/40 | Train Loss=0.0522 Acc=0.9827 | Val Loss=0.0161 Acc=0.9947 F1=0.9947 | Time=18.5s
+Epoch 14/40 | Train Loss=0.0780 Acc=0.9710 | Val Loss=0.0184 Acc=0.9963 F1=0.9963 | Time=18.5s
+Epoch 15/40 | Train Loss=0.0537 Acc=0.9820 | Val Loss=0.0115 Acc=0.9974 F1=0.9974 | Time=18.6s
+Epoch 16/40 | Train Loss=0.0366 Acc=0.9879 | Val Loss=0.0119 Acc=0.9968 F1=0.9968 | Time=18.5s
+Epoch 17/40 | Train Loss=0.0792 Acc=0.9734 | Val Loss=0.0258 Acc=0.9947 F1=0.9947 | Time=18.6s
+Epoch 18/40 | Train Loss=0.0373 Acc=0.9893 | Val Loss=0.0080 Acc=0.9979 F1=0.9979 | Time=18.5s
+Epoch 19/40 | Train Loss=0.0308 Acc=0.9903 | Val Loss=0.0078 Acc=0.9974 F1=0.9974 | Time=18.6s
+Epoch 20/40 | Train Loss=0.0233 Acc=0.9931 | Val Loss=0.0082 Acc=0.9979 F1=0.9979 | Time=18.5s
+Epoch 21/40 | Train Loss=0.0277 Acc=0.9914 | Val Loss=0.0088 Acc=0.9968 F1=0.9968 | Time=18.6s
+Epoch 22/40 | Train Loss=0.0363 Acc=0.9889 | Val Loss=0.0091 Acc=0.9984 F1=0.9984 | Time=18.8s
+Epoch 23/40 | Train Loss=0.0194 Acc=0.9949 | Val Loss=0.0053 Acc=0.9989 F1=0.9989 | Time=18.5s
+Epoch 24/40 | Train Loss=0.0187 Acc=0.9937 | Val Loss=0.0058 Acc=0.9979 F1=0.9979 | Time=18.5s
+Epoch 25/40 | Train Loss=0.0162 Acc=0.9944 | Val Loss=0.0169 Acc=0.9942 F1=0.9942 | Time=18.6s
+Epoch 26/40 | Train Loss=0.0212 Acc=0.9933 | Val Loss=0.0035 Acc=0.9995 F1=0.9995 | Time=18.3s
+Epoch 27/40 | Train Loss=0.0110 Acc=0.9967 | Val Loss=0.0037 Acc=0.9984 F1=0.9984 | Time=18.3s
+Epoch 28/40 | Train Loss=0.0099 Acc=0.9963 | Val Loss=0.0045 Acc=0.9979 F1=0.9979 | Time=18.3s
+Epoch 29/40 | Train Loss=0.0136 Acc=0.9960 | Val Loss=0.0021 Acc=1.0000 F1=1.0000 | Time=18.3s
+Epoch 30/40 | Train Loss=0.0120 Acc=0.9960 | Val Loss=0.0026 Acc=0.9989 F1=0.9989 | Time=18.3s
+Epoch 31/40 | Train Loss=0.0102 Acc=0.9968 | Val Loss=0.0021 Acc=0.9995 F1=0.9995 | Time=18.4s
+Epoch 32/40 | Train Loss=0.0135 Acc=0.9961 | Val Loss=0.0023 Acc=0.9995 F1=0.9995 | Time=18.3s
+Epoch 33/40 | Train Loss=0.0087 Acc=0.9965 | Val Loss=0.0020 Acc=0.9995 F1=0.9995 | Time=18.3s
+Epoch 34/40 | Train Loss=0.0136 Acc=0.9960 | Val Loss=0.0023 Acc=0.9995 F1=0.9995 | Time=18.3s
+Epoch 35/40 | Train Loss=0.0102 Acc=0.9974 | Val Loss=0.0019 Acc=0.9995 F1=0.9995 | Time=18.3s
+Epoch 36/40 | Train Loss=0.0099 Acc=0.9965 | Val Loss=0.0031 Acc=0.9984 F1=0.9984 | Time=18.3s
+Epoch 37/40 | Train Loss=0.0093 Acc=0.9981 | Val Loss=0.0023 Acc=0.9989 F1=0.9989 | Time=18.3s
+Epoch 38/40 | Train Loss=0.0064 Acc=0.9981 | Val Loss=0.0019 Acc=0.9995 F1=0.9995 | Time=18.3s
+Epoch 39/40 | Train Loss=0.0080 Acc=0.9977 | Val Loss=0.0020 Acc=0.9995 F1=0.9995 | Time=18.3s
+Epoch 40/40 | Train Loss=0.0083 Acc=0.9979 | Val Loss=0.0019 Acc=1.0000 F1=1.0000 | Time=18.5s
+Best: Test Acc=0.9979 P=0.9979 R=0.9979 F1=0.9979
+Checkpoint saved to E:\eswa\opensource\checkpoints\mscnn_lstm_attn_best.pth
+
+==================================================
+Final Results:
+  1D-ResNet: Acc=0.9995 P=0.9995 R=0.9995 F1=0.9995
+  MSCNN-Attention: Acc=0.9931 P=0.9932 R=0.9931 F1=0.9931
+  MSCNN-LSTM-Attention: Acc=0.9979 P=0.9979 R=0.9979 F1=0.9979

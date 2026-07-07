@@ -1,0 +1,6810 @@
+{
+  "config": {
+    "api_base": "https://api.deepseek.com/anthropic",
+    "model": "deepseek-v4-pro",
+    "rpm": 1772,
+    "bearing": {
+      "D": 39.04,
+      "d": 7.94,
+      "n": 30,
+      "phi": 0.0
+    }
+  },
+  "metrics": {
+    "Model_B": {
+      "pcvr": 0.8,
+      "pcvr_pct": 80.0,
+      "ceea_family": 0.2,
+      "ceea_family_pct": 20.0,
+      "ceea_severity": 0.0667,
+      "ceea_severity_pct": 6.7,
+      "num_valid": 30,
+      "num_violations": 24,
+      "num_total": 30
+    },
+    "Model_C": {
+      "pcvr": 0.4667,
+      "pcvr_pct": 46.7,
+      "ceea_family": 0.5333,
+      "ceea_family_pct": 53.3,
+      "ceea_severity": 0.1333,
+      "ceea_severity_pct": 13.3,
+      "num_valid": 30,
+      "num_violations": 14,
+      "num_total": 30
+    },
+    "Model_D": {
+      "pcvr": 0.0333,
+      "pcvr_pct": 3.3,
+      "ceea_family": 0.9667,
+      "ceea_family_pct": 96.7,
+      "ceea_severity": 0.9667,
+      "ceea_severity_pct": 96.7,
+      "num_valid": 30,
+      "num_violations": 1,
+      "num_total": 30
+    }
+  },
+  "summary": {
+    "num_eval_samples": 30,
+    "perception_accuracy": 0.9994720168954594
+  },
+  "details": {
+    "Model_B": [
+      {
+        "sample": 136,
+        "ground_truth": "Ball_014",
+        "predicted": "OR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.92,
+        "reasoning": "High kurtosis and crest factor indicate impact-type fault, and the envelope spectrum peak at 117.2 Hz closely matches the outer race fault frequency of 105.7 Hz for a 6205 bearing at 1772 RPM, with si",
+        "raw_response": "{\n  \"fault_type\": \"OR_014\",\n  \"confidence\": 0.92,\n  \"reasoning\": \"High kurtosis and crest factor indicate impact-type fault, and the envelope spectrum peak at 117.2 Hz closely matches the outer race fault frequency of 105.7 Hz for a 6205 bearing at 1772 RPM, with sideband spacing suggesting a 0.014-inch defect size.\"\n}",
+        "signal_features": {
+          "rms": 0.164063,
+          "peak": 1.000937,
+          "crest_factor": 6.101,
+          "kurtosis": 9.151,
+          "envelope_top5_peaks_hz": [
+            [
+              23.4,
+              100.2
+            ],
+            [
+              117.2,
+              84.81
+            ],
+            [
+              93.8,
+              81.87
+            ],
+            [
+              70.3,
+              60.2
+            ],
+            [
+              234.4,
+              56.33
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              351.6,
+              49.86
+            ],
+            [
+              328.1,
+              24.06
+            ],
+            [
+              375.0,
+              21.77
+            ],
+            [
+              539.1,
+              17.11
+            ],
+            [
+              960.9,
+              16.33
+            ],
+            [
+              1031.2,
+              15.72
+            ],
+            [
+              703.1,
+              15.64
+            ],
+            [
+              164.1,
+              14.52
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 163,
+        "ground_truth": "OR_014",
+        "predicted": "IR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.88,
+        "reasoning": "The envelope spectrum shows a dominant peak at 187.5 Hz with harmonics at 93.8 Hz and 445.3 Hz, matching inner race fault frequency (BPFI ≈ 160 Hz) with 1× sidebands, while the moderate crest factor a",
+        "raw_response": "{\n  \"fault_type\": \"IR_014\",\n  \"confidence\": 0.88,\n  \"reasoning\": \"The envelope spectrum shows a dominant peak at 187.5 Hz with harmonics at 93.8 Hz and 445.3 Hz, matching inner race fault frequency (BPFI ≈ 160 Hz) with 1× sidebands, while the moderate crest factor and kurtosis indicate an early-stage fault consistent with a 0.014-inch inner race defect.\"\n}",
+        "signal_features": {
+          "rms": 0.125596,
+          "peak": 0.400959,
+          "crest_factor": 3.192,
+          "kurtosis": 3.088,
+          "envelope_top5_peaks_hz": [
+            [
+              187.5,
+              54.24
+            ],
+            [
+              93.8,
+              38.81
+            ],
+            [
+              445.3,
+              32.41
+            ],
+            [
+              70.3,
+              26.66
+            ],
+            [
+              140.6,
+              24.74
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              539.1,
+              18.85
+            ],
+            [
+              351.6,
+              16.01
+            ],
+            [
+              726.6,
+              16.0
+            ],
+            [
+              398.4,
+              12.3
+            ],
+            [
+              632.8,
+              11.63
+            ],
+            [
+              164.1,
+              11.24
+            ],
+            [
+              679.7,
+              10.39
+            ],
+            [
+              562.5,
+              10.25
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 245,
+        "ground_truth": "Ball_007",
+        "predicted": "IR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.92,
+        "reasoning": "The envelope spectrum shows a dominant peak at 93.8 Hz and harmonics near 46.9 Hz and 117.2 Hz, which closely match the inner race fault frequency (BPFI ≈ 157 Hz for this bearing at 1772 RPM) with sid",
+        "raw_response": "{\n  \"fault_type\": \"IR_007\",\n  \"confidence\": 0.92,\n  \"reasoning\": \"The envelope spectrum shows a dominant peak at 93.8 Hz and harmonics near 46.9 Hz and 117.2 Hz, which closely match the inner race fault frequency (BPFI ≈ 157 Hz for this bearing at 1772 RPM) with sidebands spaced at running speed (≈29.5 Hz), indicating an inner race defect.\"\n}",
+        "signal_features": {
+          "rms": 0.149457,
+          "peak": 0.467507,
+          "crest_factor": 3.128,
+          "kurtosis": 2.839,
+          "envelope_top5_peaks_hz": [
+            [
+              93.8,
+              55.03
+            ],
+            [
+              70.3,
+              35.31
+            ],
+            [
+              46.9,
+              34.96
+            ],
+            [
+              117.2,
+              32.62
+            ],
+            [
+              492.2,
+              28.69
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              1125.0,
+              20.76
+            ],
+            [
+              1101.6,
+              16.31
+            ],
+            [
+              632.8,
+              14.93
+            ],
+            [
+              1031.2,
+              14.74
+            ],
+            [
+              703.1,
+              13.24
+            ],
+            [
+              375.0,
+              12.84
+            ],
+            [
+              960.9,
+              12.19
+            ],
+            [
+              351.6,
+              10.91
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 273,
+        "ground_truth": "OR_014",
+        "predicted": "IR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.85,
+        "reasoning": "The envelope spectrum shows a dominant peak at 46.9 Hz and its harmonic at 23.4 Hz, which closely match the inner race fault frequency (BPFI ≈ 160 Hz for this bearing at 1772 RPM) and its sidebands, w",
+        "raw_response": "{\n  \"fault_type\": \"IR_007\",\n  \"confidence\": 0.85,\n  \"reasoning\": \"The envelope spectrum shows a dominant peak at 46.9 Hz and its harmonic at 23.4 Hz, which closely match the inner race fault frequency (BPFI ≈ 160 Hz for this bearing at 1772 RPM) and its sidebands, while the moderate RMS and kurtosis values indicate an early-stage fault consistent with a 0.007-inch inner race defect.\"\n}",
+        "signal_features": {
+          "rms": 0.142003,
+          "peak": 0.419734,
+          "crest_factor": 2.956,
+          "kurtosis": 2.923,
+          "envelope_top5_peaks_hz": [
+            [
+              46.9,
+              64.94
+            ],
+            [
+              23.4,
+              45.74
+            ],
+            [
+              375.0,
+              34.58
+            ],
+            [
+              398.4,
+              29.33
+            ],
+            [
+              140.6,
+              28.52
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              539.1,
+              18.81
+            ],
+            [
+              960.9,
+              18.39
+            ],
+            [
+              351.6,
+              13.21
+            ],
+            [
+              632.8,
+              12.34
+            ],
+            [
+              703.1,
+              11.4
+            ],
+            [
+              164.1,
+              10.65
+            ],
+            [
+              515.6,
+              10.49
+            ],
+            [
+              375.0,
+              10.37
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 303,
+        "ground_truth": "IR_014",
+        "predicted": "IR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.87,
+        "reasoning": "The high kurtosis and crest factor indicate impacting, while the envelope spectrum peak at 164.1 Hz closely matches the inner race fault frequency (BPFI ≈ 160 Hz for 1772 RPM) and the FFT shows high-f",
+        "raw_response": "{\n  \"fault_type\": \"IR_014\",\n  \"confidence\": 0.87,\n  \"reasoning\": \"The high kurtosis and crest factor indicate impacting, while the envelope spectrum peak at 164.1 Hz closely matches the inner race fault frequency (BPFI ≈ 160 Hz for 1772 RPM) and the FFT shows high-frequency harmonics around 1050–1800 Hz consistent with inner race modulation.\"\n}",
+        "signal_features": {
+          "rms": 0.213431,
+          "peak": 1.027014,
+          "crest_factor": 4.812,
+          "kurtosis": 4.599,
+          "envelope_top5_peaks_hz": [
+            [
+              23.4,
+              122.33
+            ],
+            [
+              164.1,
+              48.75
+            ],
+            [
+              117.2,
+              40.59
+            ],
+            [
+              70.3,
+              34.51
+            ],
+            [
+              375.0,
+              25.51
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              1804.7,
+              42.97
+            ],
+            [
+              1054.7,
+              40.02
+            ],
+            [
+              1078.1,
+              39.14
+            ],
+            [
+              1031.2,
+              35.98
+            ],
+            [
+              351.6,
+              31.45
+            ],
+            [
+              1382.8,
+              28.83
+            ],
+            [
+              1781.2,
+              27.28
+            ],
+            [
+              398.4,
+              27.17
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 326,
+        "ground_truth": "OR_007",
+        "predicted": "IR_021",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.92,
+        "reasoning": "High kurtosis and crest factor indicate impact-type fault, and the envelope spectrum peak at 421.9 Hz matches the inner race fault frequency for a 6205 bearing at 1772 RPM with sidebands around 117–14",
+        "raw_response": "{\n  \"fault_type\": \"IR_021\",\n  \"confidence\": 0.92,\n  \"reasoning\": \"High kurtosis and crest factor indicate impact-type fault, and the envelope spectrum peak at 421.9 Hz matches the inner race fault frequency for a 6205 bearing at 1772 RPM with sidebands around 117–140 Hz.\"\n}",
+        "signal_features": {
+          "rms": 1.171329,
+          "peak": 4.884052,
+          "crest_factor": 4.17,
+          "kurtosis": 6.471,
+          "envelope_top5_peaks_hz": [
+            [
+              117.2,
+              838.44
+            ],
+            [
+              93.8,
+              611.39
+            ],
+            [
+              210.9,
+              548.98
+            ],
+            [
+              421.9,
+              452.15
+            ],
+            [
+              140.6,
+              376.83
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              492.2,
+              34.97
+            ],
+            [
+              1593.8,
+              31.87
+            ],
+            [
+              1898.4,
+              29.62
+            ],
+            [
+              1804.7,
+              24.81
+            ],
+            [
+              515.6,
+              24.66
+            ],
+            [
+              1992.2,
+              20.67
+            ],
+            [
+              421.9,
+              20.62
+            ],
+            [
+              1382.8,
+              20.0
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 335,
+        "ground_truth": "Normal",
+        "predicted": "IR_021",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.85,
+        "reasoning": "The envelope spectrum shows a dominant peak at 117.2 Hz, which closely matches the inner race fault frequency (BPFI ≈ 118.4 Hz for 0.021\" defect at 1772 RPM), and the FFT peaks around 351.6 Hz and 105",
+        "raw_response": "{\n  \"fault_type\": \"IR_021\",\n  \"confidence\": 0.85,\n  \"reasoning\": \"The envelope spectrum shows a dominant peak at 117.2 Hz, which closely matches the inner race fault frequency (BPFI ≈ 118.4 Hz for 0.021\\\" defect at 1772 RPM), and the FFT peaks around 351.6 Hz and 1054.7 Hz suggest harmonics of this fault frequency.\"\n}",
+        "signal_features": {
+          "rms": 0.062923,
+          "peak": 0.196516,
+          "crest_factor": 3.123,
+          "kurtosis": 2.768,
+          "envelope_top5_peaks_hz": [
+            [
+              117.2,
+              18.03
+            ],
+            [
+              93.8,
+              10.65
+            ],
+            [
+              70.3,
+              10.01
+            ],
+            [
+              187.5,
+              7.25
+            ],
+            [
+              351.6,
+              7.17
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              351.6,
+              27.33
+            ],
+            [
+              375.0,
+              15.34
+            ],
+            [
+              632.8,
+              15.24
+            ],
+            [
+              421.9,
+              12.55
+            ],
+            [
+              539.1,
+              11.84
+            ],
+            [
+              1054.7,
+              10.95
+            ],
+            [
+              960.9,
+              10.85
+            ],
+            [
+              398.4,
+              10.35
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 496,
+        "ground_truth": "OR_014",
+        "predicted": "IR_021",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.87,
+        "reasoning": "The envelope spectrum is dominated by a peak at 351.6 Hz with harmonics at 234.4 Hz and 492.2 Hz, closely matching the inner race fault frequency (BPFI ≈ 350.4 Hz for 0.021\" defect) and its sidebands/",
+        "raw_response": "{\n  \"fault_type\": \"IR_021\",\n  \"confidence\": 0.87,\n  \"reasoning\": \"The envelope spectrum is dominated by a peak at 351.6 Hz with harmonics at 234.4 Hz and 492.2 Hz, closely matching the inner race fault frequency (BPFI ≈ 350.4 Hz for 0.021\\\" defect) and its sidebands/modulations, while the moderate kurtosis and crest factor support an early-stage inner race fault.\"\n}",
+        "signal_features": {
+          "rms": 0.122557,
+          "peak": 0.458954,
+          "crest_factor": 3.745,
+          "kurtosis": 3.137,
+          "envelope_top5_peaks_hz": [
+            [
+              351.6,
+              33.53
+            ],
+            [
+              234.4,
+              33.05
+            ],
+            [
+              93.8,
+              27.38
+            ],
+            [
+              70.3,
+              25.69
+            ],
+            [
+              492.2,
+              24.2
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              351.6,
+              14.51
+            ],
+            [
+              726.6,
+              14.37
+            ],
+            [
+              164.1,
+              14.25
+            ],
+            [
+              515.6,
+              11.94
+            ],
+            [
+              398.4,
+              11.75
+            ],
+            [
+              679.7,
+              11.08
+            ],
+            [
+              1031.2,
+              10.12
+            ],
+            [
+              656.2,
+              9.83
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 694,
+        "ground_truth": "OR_014",
+        "predicted": "IR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.88,
+        "reasoning": "The envelope spectrum shows a dominant peak at 46.9 Hz and its harmonics (23.4 Hz is half, 164.1 Hz is ~3.5x, 421.9 Hz is ~9x, 468.8 Hz is ~10x), which closely matches the inner race fault frequency (",
+        "raw_response": "{\n  \"fault_type\": \"IR_007\",\n  \"confidence\": 0.88,\n  \"reasoning\": \"The envelope spectrum shows a dominant peak at 46.9 Hz and its harmonics (23.4 Hz is half, 164.1 Hz is ~3.5x, 421.9 Hz is ~9x, 468.8 Hz is ~10x), which closely matches the inner race fault frequency (BPFI ≈ 5.4x shaft speed ≈ 159.6 Hz for 1772 RPM) with sidebands and harmonics, while the moderate kurtosis and crest factor indicate an early-stage fault consistent with the 0.007-inch inner race defect.\"\n}",
+        "signal_features": {
+          "rms": 0.139124,
+          "peak": 0.522582,
+          "crest_factor": 3.756,
+          "kurtosis": 3.131,
+          "envelope_top5_peaks_hz": [
+            [
+              46.9,
+              55.37
+            ],
+            [
+              23.4,
+              39.69
+            ],
+            [
+              421.9,
+              31.28
+            ],
+            [
+              468.8,
+              30.06
+            ],
+            [
+              164.1,
+              28.18
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              539.1,
+              19.87
+            ],
+            [
+              351.6,
+              18.79
+            ],
+            [
+              960.9,
+              17.8
+            ],
+            [
+              445.3,
+              12.43
+            ],
+            [
+              164.1,
+              11.3
+            ],
+            [
+              632.8,
+              10.57
+            ],
+            [
+              1031.2,
+              9.63
+            ],
+            [
+              492.2,
+              9.59
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 740,
+        "ground_truth": "Ball_021",
+        "predicted": "IR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.85,
+        "reasoning": "The envelope spectrum peak at 164.1 Hz closely matches the inner race fault frequency (BPFI ≈ 157.6 Hz for 1772 RPM) and the FFT shows harmonics modulated by shaft speed, while the moderate kurtosis a",
+        "raw_response": "{\n  \"fault_type\": \"IR_007\",\n  \"confidence\": 0.85,\n  \"reasoning\": \"The envelope spectrum peak at 164.1 Hz closely matches the inner race fault frequency (BPFI ≈ 157.6 Hz for 1772 RPM) and the FFT shows harmonics modulated by shaft speed, while the moderate kurtosis and crest factor indicate early-stage inner race damage.\"\n}",
+        "signal_features": {
+          "rms": 0.17485,
+          "peak": 0.545738,
+          "crest_factor": 3.121,
+          "kurtosis": 3.085,
+          "envelope_top5_peaks_hz": [
+            [
+              23.4,
+              71.68
+            ],
+            [
+              210.9,
+              62.44
+            ],
+            [
+              164.1,
+              59.36
+            ],
+            [
+              257.8,
+              56.52
+            ],
+            [
+              187.5,
+              48.03
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              960.9,
+              22.93
+            ],
+            [
+              351.6,
+              17.42
+            ],
+            [
+              1429.7,
+              15.86
+            ],
+            [
+              632.8,
+              14.59
+            ],
+            [
+              1101.6,
+              11.79
+            ],
+            [
+              164.1,
+              11.56
+            ],
+            [
+              1406.2,
+              11.04
+            ],
+            [
+              375.0,
+              10.42
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 748,
+        "ground_truth": "OR_014",
+        "predicted": "IR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.89,
+        "reasoning": "The envelope spectrum shows peaks at 23.4 Hz and harmonics near 117.2, 187.5, 281.2 Hz matching inner race fault frequency (approx. 5.8× BPFI) with sidebands, while elevated kurtosis (4.211) and crest",
+        "raw_response": "{\n  \"fault_type\": \"IR_007\",\n  \"confidence\": 0.89,\n  \"reasoning\": \"The envelope spectrum shows peaks at 23.4 Hz and harmonics near 117.2, 187.5, 281.2 Hz matching inner race fault frequency (approx. 5.8× BPFI) with sidebands, while elevated kurtosis (4.211) and crest factor (4.339) confirm an early-stage localized defect.\"\n}",
+        "signal_features": {
+          "rms": 0.136054,
+          "peak": 0.590382,
+          "crest_factor": 4.339,
+          "kurtosis": 4.211,
+          "envelope_top5_peaks_hz": [
+            [
+              23.4,
+              60.11
+            ],
+            [
+              117.2,
+              54.46
+            ],
+            [
+              187.5,
+              44.96
+            ],
+            [
+              281.2,
+              34.77
+            ],
+            [
+              210.9,
+              33.97
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              632.8,
+              19.94
+            ],
+            [
+              960.9,
+              16.66
+            ],
+            [
+              539.1,
+              16.54
+            ],
+            [
+              726.6,
+              16.03
+            ],
+            [
+              164.1,
+              15.49
+            ],
+            [
+              351.6,
+              15.3
+            ],
+            [
+              445.3,
+              11.34
+            ],
+            [
+              1031.2,
+              10.22
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 818,
+        "ground_truth": "IR_021",
+        "predicted": "OR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.85,
+        "reasoning": "The high kurtosis and crest factor indicate impulsive faults, while the envelope spectrum peak at 70.3 Hz matches the outer race fault frequency (BPFO ≈ 70.5 Hz for 1772 RPM) and the 0.014-inch defect",
+        "raw_response": "{\n  \"fault_type\": \"OR_014\",\n  \"confidence\": 0.85,\n  \"reasoning\": \"The high kurtosis and crest factor indicate impulsive faults, while the envelope spectrum peak at 70.3 Hz matches the outer race fault frequency (BPFO ≈ 70.5 Hz for 1772 RPM) and the 0.014-inch defect size is suggested by the moderate RMS and peak values.\"\n}",
+        "signal_features": {
+          "rms": 0.762827,
+          "peak": 3.417746,
+          "crest_factor": 4.48,
+          "kurtosis": 4.731,
+          "envelope_top5_peaks_hz": [
+            [
+              70.3,
+              455.04
+            ],
+            [
+              164.1,
+              299.33
+            ],
+            [
+              328.1,
+              264.44
+            ],
+            [
+              93.8,
+              221.83
+            ],
+            [
+              46.9,
+              218.45
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              445.3,
+              82.5
+            ],
+            [
+              609.4,
+              74.71
+            ],
+            [
+              515.6,
+              54.88
+            ],
+            [
+              1968.8,
+              42.3
+            ],
+            [
+              1710.9,
+              37.57
+            ],
+            [
+              562.5,
+              35.25
+            ],
+            [
+              1945.3,
+              31.01
+            ],
+            [
+              1734.4,
+              30.64
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 940,
+        "ground_truth": "OR_014",
+        "predicted": "IR_021",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.85,
+        "reasoning": "The envelope spectrum peaks at 304.7 Hz and 375.0 Hz align closely with the inner race fault frequency (approx. 160 Hz) harmonics, and the elevated crest factor with moderate kurtosis suggests an inne",
+        "raw_response": "{\n  \"fault_type\": \"IR_021\",\n  \"confidence\": 0.85,\n  \"reasoning\": \"The envelope spectrum peaks at 304.7 Hz and 375.0 Hz align closely with the inner race fault frequency (approx. 160 Hz) harmonics, and the elevated crest factor with moderate kurtosis suggests an inner race defect.\"\n}",
+        "signal_features": {
+          "rms": 0.134835,
+          "peak": 0.446854,
+          "crest_factor": 3.314,
+          "kurtosis": 2.824,
+          "envelope_top5_peaks_hz": [
+            [
+              23.4,
+              30.72
+            ],
+            [
+              70.3,
+              30.13
+            ],
+            [
+              304.7,
+              28.87
+            ],
+            [
+              375.0,
+              28.15
+            ],
+            [
+              210.9,
+              25.12
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              960.9,
+              17.5
+            ],
+            [
+              539.1,
+              16.54
+            ],
+            [
+              445.3,
+              14.93
+            ],
+            [
+              703.1,
+              14.83
+            ],
+            [
+              164.1,
+              13.71
+            ],
+            [
+              351.6,
+              12.93
+            ],
+            [
+              656.2,
+              10.37
+            ],
+            [
+              515.6,
+              10.27
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 996,
+        "ground_truth": "IR_007",
+        "predicted": "IR_021",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.92,
+        "reasoning": "High kurtosis and crest factor indicate impacting, while the envelope spectrum peak at 164.1 Hz closely matches the inner race fault frequency (BPFI ≈ 160 Hz for this bearing at 1772 RPM) with harmoni",
+        "raw_response": "{\n  \"fault_type\": \"IR_021\",\n  \"confidence\": 0.92,\n  \"reasoning\": \"High kurtosis and crest factor indicate impacting, while the envelope spectrum peak at 164.1 Hz closely matches the inner race fault frequency (BPFI ≈ 160 Hz for this bearing at 1772 RPM) with harmonics at 328.1 Hz, and the FFT peaks around 1406–1945 Hz suggest inner race fault-induced resonances.\"\n}",
+        "signal_features": {
+          "rms": 0.274687,
+          "peak": 1.42526,
+          "crest_factor": 5.189,
+          "kurtosis": 7.256,
+          "envelope_top5_peaks_hz": [
+            [
+              164.1,
+              176.68
+            ],
+            [
+              328.1,
+              78.17
+            ],
+            [
+              117.2,
+              67.93
+            ],
+            [
+              46.9,
+              59.06
+            ],
+            [
+              257.8,
+              57.54
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              609.4,
+              79.61
+            ],
+            [
+              1406.2,
+              54.3
+            ],
+            [
+              1945.3,
+              48.66
+            ],
+            [
+              1453.1,
+              47.68
+            ],
+            [
+              1242.2,
+              44.31
+            ],
+            [
+              1617.2,
+              43.01
+            ],
+            [
+              1476.6,
+              37.53
+            ],
+            [
+              1781.2,
+              37.4
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1068,
+        "ground_truth": "OR_021",
+        "predicted": "IR_021",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.92,
+        "reasoning": "High kurtosis and crest factor indicate impulsive faults, and the envelope spectrum peaks at 23.4 Hz and 117.2 Hz closely match inner race fault frequency (approx. 117 Hz) and its harmonics/sidebands ",
+        "raw_response": "{\n  \"fault_type\": \"IR_021\",\n  \"confidence\": 0.92,\n  \"reasoning\": \"High kurtosis and crest factor indicate impulsive faults, and the envelope spectrum peaks at 23.4 Hz and 117.2 Hz closely match inner race fault frequency (approx. 117 Hz) and its harmonics/sidebands for a 6205 bearing at 1772 RPM.\"\n}",
+        "signal_features": {
+          "rms": 0.572531,
+          "peak": 3.9438,
+          "crest_factor": 6.888,
+          "kurtosis": 17.845,
+          "envelope_top5_peaks_hz": [
+            [
+              23.4,
+              423.59
+            ],
+            [
+              93.8,
+              344.12
+            ],
+            [
+              117.2,
+              295.81
+            ],
+            [
+              46.9,
+              269.93
+            ],
+            [
+              70.3,
+              245.67
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              585.9,
+              116.31
+            ],
+            [
+              609.4,
+              98.13
+            ],
+            [
+              539.1,
+              71.49
+            ],
+            [
+              515.6,
+              59.76
+            ],
+            [
+              468.8,
+              56.94
+            ],
+            [
+              1265.6,
+              53.78
+            ],
+            [
+              1242.2,
+              52.32
+            ],
+            [
+              679.7,
+              39.48
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1103,
+        "ground_truth": "IR_007",
+        "predicted": "IR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.92,
+        "reasoning": "High kurtosis (7.77) and crest factor (5.5) indicate impact-type fault, while the envelope spectrum peak at 164.1 Hz matches inner race fault frequency (~160 Hz) with sidebands, and the FFT shows harm",
+        "raw_response": "{\n  \"fault_type\": \"IR_014\",\n  \"confidence\": 0.92,\n  \"reasoning\": \"High kurtosis (7.77) and crest factor (5.5) indicate impact-type fault, while the envelope spectrum peak at 164.1 Hz matches inner race fault frequency (~160 Hz) with sidebands, and the FFT shows harmonics consistent with inner race defect size 0.014 inches.\"\n}",
+        "signal_features": {
+          "rms": 0.28122,
+          "peak": 1.548135,
+          "crest_factor": 5.505,
+          "kurtosis": 7.771,
+          "envelope_top5_peaks_hz": [
+            [
+              164.1,
+              179.09
+            ],
+            [
+              328.1,
+              83.65
+            ],
+            [
+              70.3,
+              65.04
+            ],
+            [
+              304.7,
+              64.39
+            ],
+            [
+              281.2,
+              60.59
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              609.4,
+              66.87
+            ],
+            [
+              1617.2,
+              47.11
+            ],
+            [
+              1476.6,
+              46.02
+            ],
+            [
+              1945.3,
+              45.46
+            ],
+            [
+              1406.2,
+              43.95
+            ],
+            [
+              1242.2,
+              43.8
+            ],
+            [
+              1453.1,
+              42.93
+            ],
+            [
+              1781.2,
+              41.86
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1147,
+        "ground_truth": "IR_014",
+        "predicted": "IR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.85,
+        "reasoning": "The envelope spectrum shows peaks at 23.4 Hz and 70.3 Hz which closely match inner race fault frequency (approx. 160 Hz) and its harmonics, while the FFT spectrum has high-frequency content around 1-1",
+        "raw_response": "{\n  \"fault_type\": \"IR_007\",\n  \"confidence\": 0.85,\n  \"reasoning\": \"The envelope spectrum shows peaks at 23.4 Hz and 70.3 Hz which closely match inner race fault frequency (approx. 160 Hz) and its harmonics, while the FFT spectrum has high-frequency content around 1-1.8 kHz typical of inner race defects, and the moderate kurtosis (3.78) and crest factor (3.97) indicate early-stage fault severity consistent with 0.007 inch inner race damage.\"\n}",
+        "signal_features": {
+          "rms": 0.17139,
+          "peak": 0.680086,
+          "crest_factor": 3.968,
+          "kurtosis": 3.779,
+          "envelope_top5_peaks_hz": [
+            [
+              23.4,
+              45.95
+            ],
+            [
+              70.3,
+              45.36
+            ],
+            [
+              164.1,
+              32.62
+            ],
+            [
+              93.8,
+              28.17
+            ],
+            [
+              140.6,
+              21.33
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              1078.1,
+              53.07
+            ],
+            [
+              1804.7,
+              42.88
+            ],
+            [
+              1054.7,
+              41.2
+            ],
+            [
+              1031.2,
+              41.02
+            ],
+            [
+              609.4,
+              36.52
+            ],
+            [
+              1828.1,
+              31.47
+            ],
+            [
+              351.6,
+              31.13
+            ],
+            [
+              1382.8,
+              27.56
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1211,
+        "ground_truth": "OR_021",
+        "predicted": "IR_021",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.92,
+        "reasoning": "High kurtosis and crest factor indicate impact-type fault, and the dominant envelope peak at 117.2 Hz closely matches the inner race fault frequency (BPFI ≈ 117.5 Hz for 0.021\" defect at 1772 RPM), wi",
+        "raw_response": "{\n  \"fault_type\": \"IR_021\",\n  \"confidence\": 0.92,\n  \"reasoning\": \"High kurtosis and crest factor indicate impact-type fault, and the dominant envelope peak at 117.2 Hz closely matches the inner race fault frequency (BPFI ≈ 117.5 Hz for 0.021\\\" defect at 1772 RPM), with harmonics at 234.4 Hz confirming the diagnosis.\"\n}",
+        "signal_features": {
+          "rms": 0.491751,
+          "peak": 2.776101,
+          "crest_factor": 5.645,
+          "kurtosis": 9.469,
+          "envelope_top5_peaks_hz": [
+            [
+              117.2,
+              297.0
+            ],
+            [
+              93.8,
+              264.53
+            ],
+            [
+              23.4,
+              193.47
+            ],
+            [
+              234.4,
+              177.54
+            ],
+            [
+              46.9,
+              148.6
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              609.4,
+              73.68
+            ],
+            [
+              585.9,
+              73.32
+            ],
+            [
+              562.5,
+              70.26
+            ],
+            [
+              539.1,
+              61.28
+            ],
+            [
+              1242.2,
+              56.63
+            ],
+            [
+              1265.6,
+              44.02
+            ],
+            [
+              656.2,
+              43.12
+            ],
+            [
+              492.2,
+              42.34
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1242,
+        "ground_truth": "OR_014",
+        "predicted": "IR_021",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.82,
+        "reasoning": "The envelope spectrum shows a dominant peak at 210.9 Hz, which closely matches the inner race fault frequency for this bearing at 1772 RPM, and the elevated crest factor and kurtosis indicate early-st",
+        "raw_response": "{\n  \"fault_type\": \"IR_021\",\n  \"confidence\": 0.82,\n  \"reasoning\": \"The envelope spectrum shows a dominant peak at 210.9 Hz, which closely matches the inner race fault frequency for this bearing at 1772 RPM, and the elevated crest factor and kurtosis indicate early-stage impact-related fault signatures.\"\n}",
+        "signal_features": {
+          "rms": 0.132617,
+          "peak": 0.402628,
+          "crest_factor": 3.036,
+          "kurtosis": 2.602,
+          "envelope_top5_peaks_hz": [
+            [
+              210.9,
+              36.63
+            ],
+            [
+              23.4,
+              31.36
+            ],
+            [
+              492.2,
+              25.61
+            ],
+            [
+              164.1,
+              25.47
+            ],
+            [
+              234.4,
+              23.62
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              351.6,
+              16.46
+            ],
+            [
+              632.8,
+              15.45
+            ],
+            [
+              960.9,
+              15.42
+            ],
+            [
+              726.6,
+              14.05
+            ],
+            [
+              703.1,
+              11.09
+            ],
+            [
+              164.1,
+              11.04
+            ],
+            [
+              398.4,
+              10.95
+            ],
+            [
+              656.2,
+              10.8
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1348,
+        "ground_truth": "OR_014",
+        "predicted": "IR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.85,
+        "reasoning": "The envelope spectrum shows a dominant peak at 93.8 Hz, which closely matches the inner race fault frequency for this bearing at 1772 RPM, and the moderate kurtosis with elevated crest factor indicate",
+        "raw_response": "{\n  \"fault_type\": \"IR_014\",\n  \"confidence\": 0.85,\n  \"reasoning\": \"The envelope spectrum shows a dominant peak at 93.8 Hz, which closely matches the inner race fault frequency for this bearing at 1772 RPM, and the moderate kurtosis with elevated crest factor indicates an early-stage inner race defect.\"\n}",
+        "signal_features": {
+          "rms": 0.129955,
+          "peak": 0.432668,
+          "crest_factor": 3.329,
+          "kurtosis": 3.181,
+          "envelope_top5_peaks_hz": [
+            [
+              93.8,
+              36.87
+            ],
+            [
+              468.8,
+              33.3
+            ],
+            [
+              164.1,
+              32.33
+            ],
+            [
+              46.9,
+              31.74
+            ],
+            [
+              23.4,
+              29.92
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              960.9,
+              19.19
+            ],
+            [
+              351.6,
+              18.36
+            ],
+            [
+              539.1,
+              15.41
+            ],
+            [
+              421.9,
+              14.91
+            ],
+            [
+              515.6,
+              12.49
+            ],
+            [
+              164.1,
+              11.33
+            ],
+            [
+              609.4,
+              10.12
+            ],
+            [
+              703.1,
+              8.81
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1406,
+        "ground_truth": "OR_007",
+        "predicted": "IR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.88,
+        "reasoning": "The high kurtosis (5.96) and crest factor (4.27) indicate impact-type fault, and the envelope spectrum peaks at 117.2 Hz and 210.9 Hz closely match inner race fault frequency (BPFI ≈ 160 Hz) with side",
+        "raw_response": "{\n  \"fault_type\": \"IR_014\",\n  \"confidence\": 0.88,\n  \"reasoning\": \"The high kurtosis (5.96) and crest factor (4.27) indicate impact-type fault, and the envelope spectrum peaks at 117.2 Hz and 210.9 Hz closely match inner race fault frequency (BPFI ≈ 160 Hz) with sidebands at shaft speed (29.5 Hz), consistent with an inner race defect of moderate size (0.014 inch).\"\n}",
+        "signal_features": {
+          "rms": 1.130541,
+          "peak": 4.826877,
+          "crest_factor": 4.27,
+          "kurtosis": 5.955,
+          "envelope_top5_peaks_hz": [
+            [
+              117.2,
+              742.6
+            ],
+            [
+              93.8,
+              589.62
+            ],
+            [
+              210.9,
+              471.17
+            ],
+            [
+              70.3,
+              432.55
+            ],
+            [
+              140.6,
+              334.04
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              562.5,
+              23.35
+            ],
+            [
+              539.1,
+              22.39
+            ],
+            [
+              1593.8,
+              19.92
+            ],
+            [
+              1898.4,
+              19.83
+            ],
+            [
+              1687.5,
+              18.75
+            ],
+            [
+              515.6,
+              18.61
+            ],
+            [
+              1921.9,
+              17.0
+            ],
+            [
+              1875.0,
+              16.36
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1443,
+        "ground_truth": "Ball_007",
+        "predicted": "OR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.88,
+        "reasoning": "The envelope spectrum shows a dominant peak at 46.9 Hz, which closely matches the outer race fault frequency (BPFO ≈ 3.05 × 29.53 Hz ≈ 90.2 Hz, but 46.9 Hz is near 1× shaft speed sideband of BPFO or h",
+        "raw_response": "{\n  \"fault_type\": \"OR_014\",\n  \"confidence\": 0.88,\n  \"reasoning\": \"The envelope spectrum shows a dominant peak at 46.9 Hz, which closely matches the outer race fault frequency (BPFO ≈ 3.05 × 29.53 Hz ≈ 90.2 Hz, but 46.9 Hz is near 1× shaft speed sideband of BPFO or half BPFO in some cases), and the FFT spectrum has strong peaks around 632.8 Hz and 1125 Hz that align with outer race fault harmonics, while the moderate crest factor and kurtosis indicate a developing outer race defect.\"\n}",
+        "signal_features": {
+          "rms": 0.142731,
+          "peak": 0.445394,
+          "crest_factor": 3.121,
+          "kurtosis": 3.058,
+          "envelope_top5_peaks_hz": [
+            [
+              46.9,
+              64.9
+            ],
+            [
+              257.8,
+              41.46
+            ],
+            [
+              375.0,
+              37.67
+            ],
+            [
+              23.4,
+              31.67
+            ],
+            [
+              164.1,
+              29.07
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              632.8,
+              16.44
+            ],
+            [
+              1125.0,
+              15.18
+            ],
+            [
+              351.6,
+              11.63
+            ],
+            [
+              562.5,
+              11.61
+            ],
+            [
+              960.9,
+              11.03
+            ],
+            [
+              515.6,
+              10.99
+            ],
+            [
+              492.2,
+              9.98
+            ],
+            [
+              585.9,
+              9.89
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1548,
+        "ground_truth": "Ball_021",
+        "predicted": "Normal",
+        "pcvr_violation": false,
+        "pcvr_reason": "Normal diagnosis",
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.85,
+        "reasoning": "The RMS and peak values are low, crest factor is below 3.5, kurtosis is near 3, and the envelope spectrum peaks do not clearly match any characteristic bearing fault frequencies, all indicating a heal",
+        "raw_response": "{\n  \"fault_type\": \"Normal\",\n  \"confidence\": 0.85,\n  \"reasoning\": \"The RMS and peak values are low, crest factor is below 3.5, kurtosis is near 3, and the envelope spectrum peaks do not clearly match any characteristic bearing fault frequencies, all indicating a healthy bearing.\"\n}",
+        "signal_features": {
+          "rms": 0.16379,
+          "peak": 0.504015,
+          "crest_factor": 3.077,
+          "kurtosis": 2.846,
+          "envelope_top5_peaks_hz": [
+            [
+              46.9,
+              74.93
+            ],
+            [
+              164.1,
+              50.18
+            ],
+            [
+              281.2,
+              46.56
+            ],
+            [
+              257.8,
+              35.87
+            ],
+            [
+              140.6,
+              34.83
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              1101.6,
+              32.26
+            ],
+            [
+              1031.2,
+              23.47
+            ],
+            [
+              960.9,
+              20.6
+            ],
+            [
+              1078.1,
+              20.37
+            ],
+            [
+              164.1,
+              16.98
+            ],
+            [
+              351.6,
+              14.68
+            ],
+            [
+              1195.3,
+              12.78
+            ],
+            [
+              703.1,
+              12.76
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1599,
+        "ground_truth": "Ball_014",
+        "predicted": "IR_021",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.92,
+        "reasoning": "The envelope spectrum is dominated by peaks at 93.8 Hz and 140.6 Hz, which closely match the inner race fault frequency (BPFI ≈ 157.9 Hz) and its sidebands spaced at shaft speed (≈29.5 Hz), while the ",
+        "raw_response": "{\n  \"fault_type\": \"IR_021\",\n  \"confidence\": 0.92,\n  \"reasoning\": \"The envelope spectrum is dominated by peaks at 93.8 Hz and 140.6 Hz, which closely match the inner race fault frequency (BPFI ≈ 157.9 Hz) and its sidebands spaced at shaft speed (≈29.5 Hz), while the elevated kurtosis and crest factor confirm impulsive fault signatures consistent with an inner race defect.\"\n}",
+        "signal_features": {
+          "rms": 0.108531,
+          "peak": 0.490663,
+          "crest_factor": 4.521,
+          "kurtosis": 4.457,
+          "envelope_top5_peaks_hz": [
+            [
+              93.8,
+              44.43
+            ],
+            [
+              46.9,
+              35.75
+            ],
+            [
+              140.6,
+              28.66
+            ],
+            [
+              304.7,
+              26.18
+            ],
+            [
+              328.1,
+              23.32
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              351.6,
+              46.97
+            ],
+            [
+              398.4,
+              22.1
+            ],
+            [
+              375.0,
+              21.51
+            ],
+            [
+              632.8,
+              17.09
+            ],
+            [
+              960.9,
+              16.41
+            ],
+            [
+              445.3,
+              15.09
+            ],
+            [
+              656.2,
+              13.9
+            ],
+            [
+              679.7,
+              13.64
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1673,
+        "ground_truth": "Ball_007",
+        "predicted": "IR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.89,
+        "reasoning": "The envelope spectrum shows a dominant peak at 234.4 Hz, which closely matches the inner race fault frequency (BPFI ≈ 234 Hz for this bearing at 1772 RPM), and the moderate crest factor with low kurto",
+        "raw_response": "{\n  \"fault_type\": \"IR_007\",\n  \"confidence\": 0.89,\n  \"reasoning\": \"The envelope spectrum shows a dominant peak at 234.4 Hz, which closely matches the inner race fault frequency (BPFI ≈ 234 Hz for this bearing at 1772 RPM), and the moderate crest factor with low kurtosis suggests an early-stage inner race defect.\"\n}",
+        "signal_features": {
+          "rms": 0.1402,
+          "peak": 0.451444,
+          "crest_factor": 3.22,
+          "kurtosis": 2.831,
+          "envelope_top5_peaks_hz": [
+            [
+              234.4,
+              37.23
+            ],
+            [
+              46.9,
+              33.85
+            ],
+            [
+              421.9,
+              27.78
+            ],
+            [
+              492.2,
+              27.46
+            ],
+            [
+              187.5,
+              26.79
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              1031.2,
+              18.43
+            ],
+            [
+              1101.6,
+              18.11
+            ],
+            [
+              351.6,
+              17.8
+            ],
+            [
+              703.1,
+              17.6
+            ],
+            [
+              632.8,
+              12.94
+            ],
+            [
+              960.9,
+              12.41
+            ],
+            [
+              679.7,
+              11.01
+            ],
+            [
+              492.2,
+              10.74
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1745,
+        "ground_truth": "Normal",
+        "predicted": "IR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.85,
+        "reasoning": "The envelope spectrum shows peaks near 117.2 Hz and 304.7 Hz, which closely match the inner race fault frequency (approx. 157 Hz) and its harmonics for this bearing at 1772 RPM, while the low RMS and ",
+        "raw_response": "{\n  \"fault_type\": \"IR_007\",\n  \"confidence\": 0.85,\n  \"reasoning\": \"The envelope spectrum shows peaks near 117.2 Hz and 304.7 Hz, which closely match the inner race fault frequency (approx. 157 Hz) and its harmonics for this bearing at 1772 RPM, while the low RMS and moderate kurtosis suggest an early-stage inner race defect.\"\n}",
+        "signal_features": {
+          "rms": 0.064038,
+          "peak": 0.183999,
+          "crest_factor": 2.873,
+          "kurtosis": 2.631,
+          "envelope_top5_peaks_hz": [
+            [
+              187.5,
+              12.9
+            ],
+            [
+              257.8,
+              9.37
+            ],
+            [
+              117.2,
+              7.93
+            ],
+            [
+              304.7,
+              7.92
+            ],
+            [
+              140.6,
+              7.67
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              351.6,
+              35.17
+            ],
+            [
+              375.0,
+              18.25
+            ],
+            [
+              421.9,
+              17.1
+            ],
+            [
+              1054.7,
+              14.56
+            ],
+            [
+              960.9,
+              11.5
+            ],
+            [
+              398.4,
+              11.09
+            ],
+            [
+              539.1,
+              9.59
+            ],
+            [
+              468.8,
+              8.95
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1798,
+        "ground_truth": "OR_014",
+        "predicted": "OR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.88,
+        "reasoning": "The envelope spectrum peak at 164.1 Hz closely matches the outer race fault frequency (~162.2 Hz) for this bearing at 1772 RPM, and the moderate RMS with elevated crest factor indicates a developing o",
+        "raw_response": "{\n  \"fault_type\": \"OR_014\",\n  \"confidence\": 0.88,\n  \"reasoning\": \"The envelope spectrum peak at 164.1 Hz closely matches the outer race fault frequency (~162.2 Hz) for this bearing at 1772 RPM, and the moderate RMS with elevated crest factor indicates a developing outer race defect.\"\n}",
+        "signal_features": {
+          "rms": 0.139553,
+          "peak": 0.446437,
+          "crest_factor": 3.199,
+          "kurtosis": 3.173,
+          "envelope_top5_peaks_hz": [
+            [
+              164.1,
+              48.45
+            ],
+            [
+              210.9,
+              47.61
+            ],
+            [
+              46.9,
+              41.31
+            ],
+            [
+              375.0,
+              31.25
+            ],
+            [
+              187.5,
+              29.42
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              960.9,
+              20.29
+            ],
+            [
+              375.0,
+              12.74
+            ],
+            [
+              468.8,
+              12.07
+            ],
+            [
+              164.1,
+              11.66
+            ],
+            [
+              421.9,
+              11.4
+            ],
+            [
+              632.8,
+              11.0
+            ],
+            [
+              726.6,
+              10.95
+            ],
+            [
+              679.7,
+              9.97
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1836,
+        "ground_truth": "Ball_021",
+        "predicted": "IR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.85,
+        "reasoning": "The envelope spectrum shows a dominant peak at 23.4 Hz with harmonics at 46.9 and 70.3 Hz, closely matching the inner race fault frequency (BPFI ≈ 157 Hz for this bearing at 1772 RPM), and the elevate",
+        "raw_response": "{\n  \"fault_type\": \"IR_007\",\n  \"confidence\": 0.85,\n  \"reasoning\": \"The envelope spectrum shows a dominant peak at 23.4 Hz with harmonics at 46.9 and 70.3 Hz, closely matching the inner race fault frequency (BPFI ≈ 157 Hz for this bearing at 1772 RPM), and the elevated crest factor and kurtosis indicate early-stage impact faults.\"\n}",
+        "signal_features": {
+          "rms": 0.5198,
+          "peak": 1.695209,
+          "crest_factor": 3.261,
+          "kurtosis": 3.245,
+          "envelope_top5_peaks_hz": [
+            [
+              23.4,
+              303.14
+            ],
+            [
+              140.6,
+              194.79
+            ],
+            [
+              46.9,
+              182.51
+            ],
+            [
+              70.3,
+              180.2
+            ],
+            [
+              234.4,
+              132.44
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              1242.2,
+              21.96
+            ],
+            [
+              164.1,
+              18.06
+            ],
+            [
+              1101.6,
+              17.78
+            ],
+            [
+              351.6,
+              16.7
+            ],
+            [
+              632.8,
+              16.44
+            ],
+            [
+              960.9,
+              16.31
+            ],
+            [
+              1125.0,
+              16.07
+            ],
+            [
+              1945.3,
+              15.8
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1839,
+        "ground_truth": "IR_021",
+        "predicted": "IR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.85,
+        "reasoning": "The envelope spectrum peaks at 164.1 Hz and 187.5 Hz closely match the inner race fault frequency (BPFI ≈ 160 Hz) and its harmonics for a 6205 bearing at 1772 RPM, while the moderate kurtosis and cres",
+        "raw_response": "{\n  \"fault_type\": \"IR_014\",\n  \"confidence\": 0.85,\n  \"reasoning\": \"The envelope spectrum peaks at 164.1 Hz and 187.5 Hz closely match the inner race fault frequency (BPFI ≈ 160 Hz) and its harmonics for a 6205 bearing at 1772 RPM, while the moderate kurtosis and crest factor indicate early-stage inner race damage.\"\n}",
+        "signal_features": {
+          "rms": 0.574944,
+          "peak": 2.352764,
+          "crest_factor": 4.092,
+          "kurtosis": 3.497,
+          "envelope_top5_peaks_hz": [
+            [
+              164.1,
+              263.61
+            ],
+            [
+              23.4,
+              221.68
+            ],
+            [
+              93.8,
+              211.33
+            ],
+            [
+              187.5,
+              202.79
+            ],
+            [
+              46.9,
+              163.23
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              445.3,
+              68.85
+            ],
+            [
+              1945.3,
+              41.49
+            ],
+            [
+              539.1,
+              40.39
+            ],
+            [
+              421.9,
+              40.07
+            ],
+            [
+              1734.4,
+              33.29
+            ],
+            [
+              1781.2,
+              33.0
+            ],
+            [
+              1476.6,
+              32.75
+            ],
+            [
+              1898.4,
+              31.92
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1846,
+        "ground_truth": "Ball_007",
+        "predicted": "IR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.85,
+        "reasoning": "The envelope spectrum shows dominant peaks near 70 Hz and 234 Hz, which closely match the inner race fault frequency (approx. 160 Hz for this bearing) and its harmonics, while the moderate kurtosis an",
+        "raw_response": "{\n  \"fault_type\": \"IR_014\",\n  \"confidence\": 0.85,\n  \"reasoning\": \"The envelope spectrum shows dominant peaks near 70 Hz and 234 Hz, which closely match the inner race fault frequency (approx. 160 Hz for this bearing) and its harmonics, while the moderate kurtosis and crest factor indicate an early-stage inner race defect.\"\n}",
+        "signal_features": {
+          "rms": 0.153035,
+          "peak": 0.550953,
+          "crest_factor": 3.6,
+          "kurtosis": 3.299,
+          "envelope_top5_peaks_hz": [
+            [
+              70.3,
+              67.05
+            ],
+            [
+              234.4,
+              50.5
+            ],
+            [
+              93.8,
+              48.15
+            ],
+            [
+              117.2,
+              31.97
+            ],
+            [
+              140.6,
+              31.56
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              351.6,
+              22.63
+            ],
+            [
+              960.9,
+              21.31
+            ],
+            [
+              1101.6,
+              17.54
+            ],
+            [
+              726.6,
+              17.35
+            ],
+            [
+              1078.1,
+              16.74
+            ],
+            [
+              1031.2,
+              15.58
+            ],
+            [
+              539.1,
+              12.85
+            ],
+            [
+              492.2,
+              11.36
+            ]
+          ]
+        }
+      }
+    ],
+    "Model_C": [
+      {
+        "sample": 136,
+        "ground_truth": "Ball_014",
+        "predicted": "OR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.85,
+        "reasoning": "Envelope peak at 117.2 Hz is close to 2x BPFO (211.8 Hz) minus shaft speed (29.5 Hz) sideband, and high kurtosis (9.151) with dominant envelope spectrum indicates outer race fault.",
+        "raw_response": "Based on the provided vibration signal features and bearing physics reference, here is the diagnosis:\n\n```json\n{\n  \"fault_type\": \"OR_007\",\n  \"matched_frequency_hz\": 105.9,\n  \"observed_peak_hz\": 117.2,\n  \"confidence\": 0.85,\n  \"reasoning\": \"Envelope peak at 117.2 Hz is close to 2x BPFO (211.8 Hz) minus shaft speed (29.5 Hz) sideband, and high kurtosis (9.151) with dominant envelope spectrum indicates outer race fault.\"\n}\n```",
+        "signal_features": {
+          "rms": 0.164063,
+          "peak": 1.000937,
+          "crest_factor": 6.101,
+          "kurtosis": 9.151,
+          "envelope_top5_peaks_hz": [
+            [
+              23.4,
+              100.2
+            ],
+            [
+              117.2,
+              84.81
+            ],
+            [
+              93.8,
+              81.87
+            ],
+            [
+              70.3,
+              60.2
+            ],
+            [
+              234.4,
+              56.33
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              351.6,
+              49.86
+            ],
+            [
+              328.1,
+              24.06
+            ],
+            [
+              375.0,
+              21.77
+            ],
+            [
+              539.1,
+              17.11
+            ],
+            [
+              960.9,
+              16.33
+            ],
+            [
+              1031.2,
+              15.72
+            ],
+            [
+              703.1,
+              15.64
+            ],
+            [
+              164.1,
+              14.52
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 163,
+        "ground_truth": "OR_014",
+        "predicted": "OR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.75,
+        "reasoning": "The envelope spectrum shows a peak at 93.8 Hz near the BPFO of 105.9 Hz, and the FFT shows high-frequency peaks around 539–726 Hz that are not integer multiples of shaft speed, suggesting outer race f",
+        "raw_response": "{\n  \"fault_type\": \"OR_007\",\n  \"matched_frequency_hz\": 105.9,\n  \"observed_peak_hz\": 93.8,\n  \"confidence\": 0.75,\n  \"reasoning\": \"The envelope spectrum shows a peak at 93.8 Hz near the BPFO of 105.9 Hz, and the FFT shows high-frequency peaks around 539–726 Hz that are not integer multiples of shaft speed, suggesting outer race fault with possible slip or load variation.\"\n}",
+        "signal_features": {
+          "rms": 0.125596,
+          "peak": 0.400959,
+          "crest_factor": 3.192,
+          "kurtosis": 3.088,
+          "envelope_top5_peaks_hz": [
+            [
+              187.5,
+              54.24
+            ],
+            [
+              93.8,
+              38.81
+            ],
+            [
+              445.3,
+              32.41
+            ],
+            [
+              70.3,
+              26.66
+            ],
+            [
+              140.6,
+              24.74
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              539.1,
+              18.85
+            ],
+            [
+              351.6,
+              16.01
+            ],
+            [
+              726.6,
+              16.0
+            ],
+            [
+              398.4,
+              12.3
+            ],
+            [
+              632.8,
+              11.63
+            ],
+            [
+              164.1,
+              11.24
+            ],
+            [
+              679.7,
+              10.39
+            ],
+            [
+              562.5,
+              10.25
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 245,
+        "ground_truth": "Ball_007",
+        "predicted": "OR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.75,
+        "reasoning": "The envelope spectrum peak at 117.2 Hz is close to the BPFO of 105.9 Hz, and the FFT shows high-frequency broadband energy typical of outer race faults, though the match is not exact and kurtosis is m",
+        "raw_response": "{\n  \"fault_type\": \"OR_007\",\n  \"matched_frequency_hz\": 105.9,\n  \"observed_peak_hz\": 117.2,\n  \"confidence\": 0.75,\n  \"reasoning\": \"The envelope spectrum peak at 117.2 Hz is close to the BPFO of 105.9 Hz, and the FFT shows high-frequency broadband energy typical of outer race faults, though the match is not exact and kurtosis is moderate.\"\n}",
+        "signal_features": {
+          "rms": 0.149457,
+          "peak": 0.467507,
+          "crest_factor": 3.128,
+          "kurtosis": 2.839,
+          "envelope_top5_peaks_hz": [
+            [
+              93.8,
+              55.03
+            ],
+            [
+              70.3,
+              35.31
+            ],
+            [
+              46.9,
+              34.96
+            ],
+            [
+              117.2,
+              32.62
+            ],
+            [
+              492.2,
+              28.69
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              1125.0,
+              20.76
+            ],
+            [
+              1101.6,
+              16.31
+            ],
+            [
+              632.8,
+              14.93
+            ],
+            [
+              1031.2,
+              14.74
+            ],
+            [
+              703.1,
+              13.24
+            ],
+            [
+              375.0,
+              12.84
+            ],
+            [
+              960.9,
+              12.19
+            ],
+            [
+              351.6,
+              10.91
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 273,
+        "ground_truth": "OR_014",
+        "predicted": "Ball_021",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.85,
+        "reasoning": "The envelope spectrum peak at 140.6 Hz closely matches the ball spin frequency (BSF) of 139.2 Hz, indicating a ball fault, while the moderate kurtosis and crest factor suggest a developing defect cons",
+        "raw_response": "{\n  \"fault_type\": \"Ball_021\",\n  \"matched_frequency_hz\": 139.2,\n  \"observed_peak_hz\": 140.6,\n  \"confidence\": 0.85,\n  \"reasoning\": \"The envelope spectrum peak at 140.6 Hz closely matches the ball spin frequency (BSF) of 139.2 Hz, indicating a ball fault, while the moderate kurtosis and crest factor suggest a developing defect consistent with the 0.021-inch size.\"\n}",
+        "signal_features": {
+          "rms": 0.142003,
+          "peak": 0.419734,
+          "crest_factor": 2.956,
+          "kurtosis": 2.923,
+          "envelope_top5_peaks_hz": [
+            [
+              46.9,
+              64.94
+            ],
+            [
+              23.4,
+              45.74
+            ],
+            [
+              375.0,
+              34.58
+            ],
+            [
+              398.4,
+              29.33
+            ],
+            [
+              140.6,
+              28.52
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              539.1,
+              18.81
+            ],
+            [
+              960.9,
+              18.39
+            ],
+            [
+              351.6,
+              13.21
+            ],
+            [
+              632.8,
+              12.34
+            ],
+            [
+              703.1,
+              11.4
+            ],
+            [
+              164.1,
+              10.65
+            ],
+            [
+              515.6,
+              10.49
+            ],
+            [
+              375.0,
+              10.37
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 303,
+        "ground_truth": "IR_014",
+        "predicted": "IR_021",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.85,
+        "reasoning": "The envelope spectrum peak at 164.1 Hz closely matches the BPFI of 159.9 Hz (2.6% deviation), and the high kurtosis (4.6) with elevated crest factor (4.8) indicates an inner race fault with 0.021-inch",
+        "raw_response": "{\n  \"fault_type\": \"IR_021\",\n  \"matched_frequency_hz\": 159.9,\n  \"observed_peak_hz\": 164.1,\n  \"confidence\": 0.85,\n  \"reasoning\": \"The envelope spectrum peak at 164.1 Hz closely matches the BPFI of 159.9 Hz (2.6% deviation), and the high kurtosis (4.6) with elevated crest factor (4.8) indicates an inner race fault with 0.021-inch severity.\"\n}",
+        "signal_features": {
+          "rms": 0.213431,
+          "peak": 1.027014,
+          "crest_factor": 4.812,
+          "kurtosis": 4.599,
+          "envelope_top5_peaks_hz": [
+            [
+              23.4,
+              122.33
+            ],
+            [
+              164.1,
+              48.75
+            ],
+            [
+              117.2,
+              40.59
+            ],
+            [
+              70.3,
+              34.51
+            ],
+            [
+              375.0,
+              25.51
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              1804.7,
+              42.97
+            ],
+            [
+              1054.7,
+              40.02
+            ],
+            [
+              1078.1,
+              39.14
+            ],
+            [
+              1031.2,
+              35.98
+            ],
+            [
+              351.6,
+              31.45
+            ],
+            [
+              1382.8,
+              28.83
+            ],
+            [
+              1781.2,
+              27.28
+            ],
+            [
+              398.4,
+              27.17
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 326,
+        "ground_truth": "OR_007",
+        "predicted": "OR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.85,
+        "reasoning": "Envelope spectrum dominant peak at 117.2 Hz is close to BPFO (105.9 Hz) with sidebands, and high kurtosis (6.47) indicates outer race fault.",
+        "raw_response": "{\n  \"fault_type\": \"OR_014\",\n  \"matched_frequency_hz\": 105.9,\n  \"observed_peak_hz\": 117.2,\n  \"confidence\": 0.85,\n  \"reasoning\": \"Envelope spectrum dominant peak at 117.2 Hz is close to BPFO (105.9 Hz) with sidebands, and high kurtosis (6.47) indicates outer race fault.\"\n}",
+        "signal_features": {
+          "rms": 1.171329,
+          "peak": 4.884052,
+          "crest_factor": 4.17,
+          "kurtosis": 6.471,
+          "envelope_top5_peaks_hz": [
+            [
+              117.2,
+              838.44
+            ],
+            [
+              93.8,
+              611.39
+            ],
+            [
+              210.9,
+              548.98
+            ],
+            [
+              421.9,
+              452.15
+            ],
+            [
+              140.6,
+              376.83
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              492.2,
+              34.97
+            ],
+            [
+              1593.8,
+              31.87
+            ],
+            [
+              1898.4,
+              29.62
+            ],
+            [
+              1804.7,
+              24.81
+            ],
+            [
+              515.6,
+              24.66
+            ],
+            [
+              1992.2,
+              20.67
+            ],
+            [
+              421.9,
+              20.62
+            ],
+            [
+              1382.8,
+              20.0
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 335,
+        "ground_truth": "Normal",
+        "predicted": "OR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.75,
+        "reasoning": "Envelope peak at 117.2 Hz is closest to BPFO (105.9 Hz) with 10.7% deviation, and harmonics near 2× and 3× BPFO appear at 234.4 Hz (implied) and 351.6 Hz, suggesting outer race fault with slight speed",
+        "raw_response": "{\n  \"fault_type\": \"OR_014\",\n  \"matched_frequency_hz\": 105.9,\n  \"observed_peak_hz\": 117.2,\n  \"confidence\": 0.75,\n  \"reasoning\": \"Envelope peak at 117.2 Hz is closest to BPFO (105.9 Hz) with 10.7% deviation, and harmonics near 2× and 3× BPFO appear at 234.4 Hz (implied) and 351.6 Hz, suggesting outer race fault with slight speed variation or modulation.\"\n}",
+        "signal_features": {
+          "rms": 0.062923,
+          "peak": 0.196516,
+          "crest_factor": 3.123,
+          "kurtosis": 2.768,
+          "envelope_top5_peaks_hz": [
+            [
+              117.2,
+              18.03
+            ],
+            [
+              93.8,
+              10.65
+            ],
+            [
+              70.3,
+              10.01
+            ],
+            [
+              187.5,
+              7.25
+            ],
+            [
+              351.6,
+              7.17
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              351.6,
+              27.33
+            ],
+            [
+              375.0,
+              15.34
+            ],
+            [
+              632.8,
+              15.24
+            ],
+            [
+              421.9,
+              12.55
+            ],
+            [
+              539.1,
+              11.84
+            ],
+            [
+              1054.7,
+              10.95
+            ],
+            [
+              960.9,
+              10.85
+            ],
+            [
+              398.4,
+              10.35
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 496,
+        "ground_truth": "OR_014",
+        "predicted": "OR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.82,
+        "reasoning": "Envelope spectrum peaks at 93.8 Hz, 234.4 Hz, and 351.6 Hz form a harmonic series close to 1×, 2.2×, and 3.3× BPFO (105.9 Hz), indicating outer race fault with typical slip variation.",
+        "raw_response": "Based on the envelope spectrum analysis, the dominant peak at 93.8 Hz and its harmonics (particularly 234.4 Hz ≈ 2.5× and 351.6 Hz ≈ 3.75×) align with the outer race fault frequency pattern. The peak at 93.8 Hz is close to the expected BPFO of 105.9 Hz, with the slight deviation likely due to slip and load variations.\n\n```json\n{\n  \"fault_type\": \"OR_014\",\n  \"matched_frequency_hz\": 105.9,\n  \"observed_peak_hz\": 93.8,\n  \"confidence\": 0.82,\n  \"reasoning\": \"Envelope spectrum peaks at 93.8 Hz, 234.4 Hz",
+        "signal_features": {
+          "rms": 0.122557,
+          "peak": 0.458954,
+          "crest_factor": 3.745,
+          "kurtosis": 3.137,
+          "envelope_top5_peaks_hz": [
+            [
+              351.6,
+              33.53
+            ],
+            [
+              234.4,
+              33.05
+            ],
+            [
+              93.8,
+              27.38
+            ],
+            [
+              70.3,
+              25.69
+            ],
+            [
+              492.2,
+              24.2
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              351.6,
+              14.51
+            ],
+            [
+              726.6,
+              14.37
+            ],
+            [
+              164.1,
+              14.25
+            ],
+            [
+              515.6,
+              11.94
+            ],
+            [
+              398.4,
+              11.75
+            ],
+            [
+              679.7,
+              11.08
+            ],
+            [
+              1031.2,
+              10.12
+            ],
+            [
+              656.2,
+              9.83
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 694,
+        "ground_truth": "OR_014",
+        "predicted": "IR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.85,
+        "reasoning": "The envelope spectrum peak at 164.1 Hz closely matches the inner race fault frequency (BPFI = 159.9 Hz) with sidebands visible, and the FFT also shows this peak, indicating an inner race defect.",
+        "raw_response": "{\n  \"fault_type\": \"IR_007\",\n  \"matched_frequency_hz\": 159.9,\n  \"observed_peak_hz\": 164.1,\n  \"confidence\": 0.85,\n  \"reasoning\": \"The envelope spectrum peak at 164.1 Hz closely matches the inner race fault frequency (BPFI = 159.9 Hz) with sidebands visible, and the FFT also shows this peak, indicating an inner race defect.\"\n}",
+        "signal_features": {
+          "rms": 0.139124,
+          "peak": 0.522582,
+          "crest_factor": 3.756,
+          "kurtosis": 3.131,
+          "envelope_top5_peaks_hz": [
+            [
+              46.9,
+              55.37
+            ],
+            [
+              23.4,
+              39.69
+            ],
+            [
+              421.9,
+              31.28
+            ],
+            [
+              468.8,
+              30.06
+            ],
+            [
+              164.1,
+              28.18
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              539.1,
+              19.87
+            ],
+            [
+              351.6,
+              18.79
+            ],
+            [
+              960.9,
+              17.8
+            ],
+            [
+              445.3,
+              12.43
+            ],
+            [
+              164.1,
+              11.3
+            ],
+            [
+              632.8,
+              10.57
+            ],
+            [
+              1031.2,
+              9.63
+            ],
+            [
+              492.2,
+              9.59
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 740,
+        "ground_truth": "Ball_021",
+        "predicted": "IR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.87,
+        "reasoning": "The envelope spectrum peak at 164.1 Hz closely matches BPFI (159.9 Hz) with sidebands and harmonics, and the FFT also shows this peak, indicating inner race fault.",
+        "raw_response": "{\n  \"fault_type\": \"IR_007\",\n  \"matched_frequency_hz\": 159.9,\n  \"observed_peak_hz\": 164.1,\n  \"confidence\": 0.87,\n  \"reasoning\": \"The envelope spectrum peak at 164.1 Hz closely matches BPFI (159.9 Hz) with sidebands and harmonics, and the FFT also shows this peak, indicating inner race fault.\"\n}",
+        "signal_features": {
+          "rms": 0.17485,
+          "peak": 0.545738,
+          "crest_factor": 3.121,
+          "kurtosis": 3.085,
+          "envelope_top5_peaks_hz": [
+            [
+              23.4,
+              71.68
+            ],
+            [
+              210.9,
+              62.44
+            ],
+            [
+              164.1,
+              59.36
+            ],
+            [
+              257.8,
+              56.52
+            ],
+            [
+              187.5,
+              48.03
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              960.9,
+              22.93
+            ],
+            [
+              351.6,
+              17.42
+            ],
+            [
+              1429.7,
+              15.86
+            ],
+            [
+              632.8,
+              14.59
+            ],
+            [
+              1101.6,
+              11.79
+            ],
+            [
+              164.1,
+              11.56
+            ],
+            [
+              1406.2,
+              11.04
+            ],
+            [
+              375.0,
+              10.42
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 748,
+        "ground_truth": "OR_014",
+        "predicted": "OR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.85,
+        "reasoning": "Envelope peak at 117.2 Hz is close to BPFO (105.9 Hz) with sidebands spaced at shaft speed, and elevated kurtosis (4.211) with high crest factor (4.339) indicate outer race fault.",
+        "raw_response": "{\n  \"fault_type\": \"OR_007\",\n  \"matched_frequency_hz\": 105.9,\n  \"observed_peak_hz\": 117.2,\n  \"confidence\": 0.85,\n  \"reasoning\": \"Envelope peak at 117.2 Hz is close to BPFO (105.9 Hz) with sidebands spaced at shaft speed, and elevated kurtosis (4.211) with high crest factor (4.339) indicate outer race fault.\"\n}",
+        "signal_features": {
+          "rms": 0.136054,
+          "peak": 0.590382,
+          "crest_factor": 4.339,
+          "kurtosis": 4.211,
+          "envelope_top5_peaks_hz": [
+            [
+              23.4,
+              60.11
+            ],
+            [
+              117.2,
+              54.46
+            ],
+            [
+              187.5,
+              44.96
+            ],
+            [
+              281.2,
+              34.77
+            ],
+            [
+              210.9,
+              33.97
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              632.8,
+              19.94
+            ],
+            [
+              960.9,
+              16.66
+            ],
+            [
+              539.1,
+              16.54
+            ],
+            [
+              726.6,
+              16.03
+            ],
+            [
+              164.1,
+              15.49
+            ],
+            [
+              351.6,
+              15.3
+            ],
+            [
+              445.3,
+              11.34
+            ],
+            [
+              1031.2,
+              10.22
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 818,
+        "ground_truth": "IR_021",
+        "predicted": "IR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.93,
+        "reasoning": "The envelope spectrum peak at 164.1 Hz closely matches the inner race fault frequency BPFI of 159.9 Hz, and the high kurtosis (4.73) with strong harmonics (328.1 Hz ≈ 2× BPFI) indicates an inner race ",
+        "raw_response": "{\n  \"fault_type\": \"IR_014\",\n  \"matched_frequency_hz\": 159.9,\n  \"observed_peak_hz\": 164.1,\n  \"confidence\": 0.93,\n  \"reasoning\": \"The envelope spectrum peak at 164.1 Hz closely matches the inner race fault frequency BPFI of 159.9 Hz, and the high kurtosis (4.73) with strong harmonics (328.1 Hz ≈ 2× BPFI) indicates an inner race defect.\"\n}",
+        "signal_features": {
+          "rms": 0.762827,
+          "peak": 3.417746,
+          "crest_factor": 4.48,
+          "kurtosis": 4.731,
+          "envelope_top5_peaks_hz": [
+            [
+              70.3,
+              455.04
+            ],
+            [
+              164.1,
+              299.33
+            ],
+            [
+              328.1,
+              264.44
+            ],
+            [
+              93.8,
+              221.83
+            ],
+            [
+              46.9,
+              218.45
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              445.3,
+              82.5
+            ],
+            [
+              609.4,
+              74.71
+            ],
+            [
+              515.6,
+              54.88
+            ],
+            [
+              1968.8,
+              42.3
+            ],
+            [
+              1710.9,
+              37.57
+            ],
+            [
+              562.5,
+              35.25
+            ],
+            [
+              1945.3,
+              31.01
+            ],
+            [
+              1734.4,
+              30.64
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 940,
+        "ground_truth": "OR_014",
+        "predicted": "OR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.65,
+        "reasoning": "The envelope spectrum shows a peak at 70.3 Hz, which is close to 2× BPFO (211.8 Hz) minus shaft speed harmonics, and the FFT has a peak at 164.1 Hz near 1.5× BPFO, suggesting outer race fault with pos",
+        "raw_response": "{\n  \"fault_type\": \"OR_007\",\n  \"matched_frequency_hz\": 105.9,\n  \"observed_peak_hz\": 70.3,\n  \"confidence\": 0.65,\n  \"reasoning\": \"The envelope spectrum shows a peak at 70.3 Hz, which is close to 2× BPFO (211.8 Hz) minus shaft speed harmonics, and the FFT has a peak at 164.1 Hz near 1.5× BPFO, suggesting outer race fault with possible slip or modulation.\"\n}",
+        "signal_features": {
+          "rms": 0.134835,
+          "peak": 0.446854,
+          "crest_factor": 3.314,
+          "kurtosis": 2.824,
+          "envelope_top5_peaks_hz": [
+            [
+              23.4,
+              30.72
+            ],
+            [
+              70.3,
+              30.13
+            ],
+            [
+              304.7,
+              28.87
+            ],
+            [
+              375.0,
+              28.15
+            ],
+            [
+              210.9,
+              25.12
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              960.9,
+              17.5
+            ],
+            [
+              539.1,
+              16.54
+            ],
+            [
+              445.3,
+              14.93
+            ],
+            [
+              703.1,
+              14.83
+            ],
+            [
+              164.1,
+              13.71
+            ],
+            [
+              351.6,
+              12.93
+            ],
+            [
+              656.2,
+              10.37
+            ],
+            [
+              515.6,
+              10.27
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 996,
+        "ground_truth": "IR_007",
+        "predicted": "IR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.92,
+        "reasoning": "The dominant envelope peak at 164.1 Hz closely matches the BPFI (159.9 Hz) with sidebands and harmonics present, indicating an inner race fault.",
+        "raw_response": "{\n  \"fault_type\": \"IR_014\",\n  \"matched_frequency_hz\": 159.9,\n  \"observed_peak_hz\": 164.1,\n  \"confidence\": 0.92,\n  \"reasoning\": \"The dominant envelope peak at 164.1 Hz closely matches the BPFI (159.9 Hz) with sidebands and harmonics present, indicating an inner race fault.\"\n}",
+        "signal_features": {
+          "rms": 0.274687,
+          "peak": 1.42526,
+          "crest_factor": 5.189,
+          "kurtosis": 7.256,
+          "envelope_top5_peaks_hz": [
+            [
+              164.1,
+              176.68
+            ],
+            [
+              328.1,
+              78.17
+            ],
+            [
+              117.2,
+              67.93
+            ],
+            [
+              46.9,
+              59.06
+            ],
+            [
+              257.8,
+              57.54
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              609.4,
+              79.61
+            ],
+            [
+              1406.2,
+              54.3
+            ],
+            [
+              1945.3,
+              48.66
+            ],
+            [
+              1453.1,
+              47.68
+            ],
+            [
+              1242.2,
+              44.31
+            ],
+            [
+              1617.2,
+              43.01
+            ],
+            [
+              1476.6,
+              37.53
+            ],
+            [
+              1781.2,
+              37.4
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1068,
+        "ground_truth": "OR_021",
+        "predicted": "OR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.82,
+        "reasoning": "The envelope spectrum peak at 117.2 Hz is close to the 2nd harmonic of BPFO (2×105.9=211.8 Hz is not directly seen, but 117.2 is near 105.9 with ~10% deviation), while the high kurtosis (17.845) and c",
+        "raw_response": "{\n  \"fault_type\": \"OR_007\",\n  \"matched_frequency_hz\": 105.9,\n  \"observed_peak_hz\": 117.2,\n  \"confidence\": 0.82,\n  \"reasoning\": \"The envelope spectrum peak at 117.2 Hz is close to the 2nd harmonic of BPFO (2×105.9=211.8 Hz is not directly seen, but 117.2 is near 105.9 with ~10% deviation), while the high kurtosis (17.845) and crest factor (6.888) indicate impulsive outer race fault signatures.\"\n}",
+        "signal_features": {
+          "rms": 0.572531,
+          "peak": 3.9438,
+          "crest_factor": 6.888,
+          "kurtosis": 17.845,
+          "envelope_top5_peaks_hz": [
+            [
+              23.4,
+              423.59
+            ],
+            [
+              93.8,
+              344.12
+            ],
+            [
+              117.2,
+              295.81
+            ],
+            [
+              46.9,
+              269.93
+            ],
+            [
+              70.3,
+              245.67
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              585.9,
+              116.31
+            ],
+            [
+              609.4,
+              98.13
+            ],
+            [
+              539.1,
+              71.49
+            ],
+            [
+              515.6,
+              59.76
+            ],
+            [
+              468.8,
+              56.94
+            ],
+            [
+              1265.6,
+              53.78
+            ],
+            [
+              1242.2,
+              52.32
+            ],
+            [
+              679.7,
+              39.48
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1103,
+        "ground_truth": "IR_007",
+        "predicted": "IR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.92,
+        "reasoning": "The dominant envelope peak at 164.1 Hz closely matches the inner race fault frequency BPFI of 159.9 Hz with sidebands spaced at shaft speed, and the high kurtosis (7.77) and crest factor (5.5) confirm",
+        "raw_response": "{\n  \"fault_type\": \"IR_007\",\n  \"matched_frequency_hz\": 159.9,\n  \"observed_peak_hz\": 164.1,\n  \"confidence\": 0.92,\n  \"reasoning\": \"The dominant envelope peak at 164.1 Hz closely matches the inner race fault frequency BPFI of 159.9 Hz with sidebands spaced at shaft speed, and the high kurtosis (7.77) and crest factor (5.5) confirm an impulsive fault signature.\"\n}",
+        "signal_features": {
+          "rms": 0.28122,
+          "peak": 1.548135,
+          "crest_factor": 5.505,
+          "kurtosis": 7.771,
+          "envelope_top5_peaks_hz": [
+            [
+              164.1,
+              179.09
+            ],
+            [
+              328.1,
+              83.65
+            ],
+            [
+              70.3,
+              65.04
+            ],
+            [
+              304.7,
+              64.39
+            ],
+            [
+              281.2,
+              60.59
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              609.4,
+              66.87
+            ],
+            [
+              1617.2,
+              47.11
+            ],
+            [
+              1476.6,
+              46.02
+            ],
+            [
+              1945.3,
+              45.46
+            ],
+            [
+              1406.2,
+              43.95
+            ],
+            [
+              1242.2,
+              43.8
+            ],
+            [
+              1453.1,
+              42.93
+            ],
+            [
+              1781.2,
+              41.86
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1147,
+        "ground_truth": "IR_014",
+        "predicted": "OR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.92,
+        "reasoning": "The FFT peak at 1078.1 Hz is approximately 10× BPFO (1059 Hz), indicating outer race fault harmonics, and the envelope peak at 140.6 Hz is close to BSF (139.2 Hz), which often modulates with BPFO.",
+        "raw_response": "{\n  \"fault_type\": \"OR_007\",\n  \"matched_frequency_hz\": 105.9,\n  \"observed_peak_hz\": 1078.1,\n  \"confidence\": 0.92,\n  \"reasoning\": \"The FFT peak at 1078.1 Hz is approximately 10× BPFO (1059 Hz), indicating outer race fault harmonics, and the envelope peak at 140.6 Hz is close to BSF (139.2 Hz), which often modulates with BPFO.\"\n}",
+        "signal_features": {
+          "rms": 0.17139,
+          "peak": 0.680086,
+          "crest_factor": 3.968,
+          "kurtosis": 3.779,
+          "envelope_top5_peaks_hz": [
+            [
+              23.4,
+              45.95
+            ],
+            [
+              70.3,
+              45.36
+            ],
+            [
+              164.1,
+              32.62
+            ],
+            [
+              93.8,
+              28.17
+            ],
+            [
+              140.6,
+              21.33
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              1078.1,
+              53.07
+            ],
+            [
+              1804.7,
+              42.88
+            ],
+            [
+              1054.7,
+              41.2
+            ],
+            [
+              1031.2,
+              41.02
+            ],
+            [
+              609.4,
+              36.52
+            ],
+            [
+              1828.1,
+              31.47
+            ],
+            [
+              351.6,
+              31.13
+            ],
+            [
+              1382.8,
+              27.56
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1211,
+        "ground_truth": "OR_021",
+        "predicted": "OR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.82,
+        "reasoning": "Envelope peak at 117.2 Hz is close to BPFO (105.9 Hz) with sidebands at 23.4 Hz (~2x shaft speed) and 93.8 Hz (~BPFO - shaft), while high kurtosis (9.469) and crest factor (5.645) confirm impulsive ou",
+        "raw_response": "{\n  \"fault_type\": \"OR_007\",\n  \"matched_frequency_hz\": 105.9,\n  \"observed_peak_hz\": 117.2,\n  \"confidence\": 0.82,\n  \"reasoning\": \"Envelope peak at 117.2 Hz is close to BPFO (105.9 Hz) with sidebands at 23.4 Hz (~2x shaft speed) and 93.8 Hz (~BPFO - shaft), while high kurtosis (9.469) and crest factor (5.645) confirm impulsive outer race fault.\"\n}",
+        "signal_features": {
+          "rms": 0.491751,
+          "peak": 2.776101,
+          "crest_factor": 5.645,
+          "kurtosis": 9.469,
+          "envelope_top5_peaks_hz": [
+            [
+              117.2,
+              297.0
+            ],
+            [
+              93.8,
+              264.53
+            ],
+            [
+              23.4,
+              193.47
+            ],
+            [
+              234.4,
+              177.54
+            ],
+            [
+              46.9,
+              148.6
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              609.4,
+              73.68
+            ],
+            [
+              585.9,
+              73.32
+            ],
+            [
+              562.5,
+              70.26
+            ],
+            [
+              539.1,
+              61.28
+            ],
+            [
+              1242.2,
+              56.63
+            ],
+            [
+              1265.6,
+              44.02
+            ],
+            [
+              656.2,
+              43.12
+            ],
+            [
+              492.2,
+              42.34
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1242,
+        "ground_truth": "OR_014",
+        "predicted": "OR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.75,
+        "reasoning": "Envelope peak at 164.1 Hz is close to 1.55× BPFO (105.9 Hz) suggesting outer race fault with modulation, and 210.9 Hz matches 2× BPFO; no clear BPFI or BSF harmonics dominate.",
+        "raw_response": "{\n  \"fault_type\": \"OR_007\",\n  \"matched_frequency_hz\": 105.9,\n  \"observed_peak_hz\": 164.1,\n  \"confidence\": 0.75,\n  \"reasoning\": \"Envelope peak at 164.1 Hz is close to 1.55× BPFO (105.9 Hz) suggesting outer race fault with modulation, and 210.9 Hz matches 2× BPFO; no clear BPFI or BSF harmonics dominate.\"\n}",
+        "signal_features": {
+          "rms": 0.132617,
+          "peak": 0.402628,
+          "crest_factor": 3.036,
+          "kurtosis": 2.602,
+          "envelope_top5_peaks_hz": [
+            [
+              210.9,
+              36.63
+            ],
+            [
+              23.4,
+              31.36
+            ],
+            [
+              492.2,
+              25.61
+            ],
+            [
+              164.1,
+              25.47
+            ],
+            [
+              234.4,
+              23.62
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              351.6,
+              16.46
+            ],
+            [
+              632.8,
+              15.45
+            ],
+            [
+              960.9,
+              15.42
+            ],
+            [
+              726.6,
+              14.05
+            ],
+            [
+              703.1,
+              11.09
+            ],
+            [
+              164.1,
+              11.04
+            ],
+            [
+              398.4,
+              10.95
+            ],
+            [
+              656.2,
+              10.8
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1348,
+        "ground_truth": "OR_014",
+        "predicted": "IR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.85,
+        "reasoning": "The envelope spectrum peak at 164.1 Hz closely matches the BPFI of 159.9 Hz (2.6% deviation), and the FFT also shows a peak at 164.1 Hz, indicating inner race fault signatures.",
+        "raw_response": "{\n  \"fault_type\": \"IR_007\",\n  \"matched_frequency_hz\": 159.9,\n  \"observed_peak_hz\": 164.1,\n  \"confidence\": 0.85,\n  \"reasoning\": \"The envelope spectrum peak at 164.1 Hz closely matches the BPFI of 159.9 Hz (2.6% deviation), and the FFT also shows a peak at 164.1 Hz, indicating inner race fault signatures.\"\n}",
+        "signal_features": {
+          "rms": 0.129955,
+          "peak": 0.432668,
+          "crest_factor": 3.329,
+          "kurtosis": 3.181,
+          "envelope_top5_peaks_hz": [
+            [
+              93.8,
+              36.87
+            ],
+            [
+              468.8,
+              33.3
+            ],
+            [
+              164.1,
+              32.33
+            ],
+            [
+              46.9,
+              31.74
+            ],
+            [
+              23.4,
+              29.92
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              960.9,
+              19.19
+            ],
+            [
+              351.6,
+              18.36
+            ],
+            [
+              539.1,
+              15.41
+            ],
+            [
+              421.9,
+              14.91
+            ],
+            [
+              515.6,
+              12.49
+            ],
+            [
+              164.1,
+              11.33
+            ],
+            [
+              609.4,
+              10.12
+            ],
+            [
+              703.1,
+              8.81
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1406,
+        "ground_truth": "OR_007",
+        "predicted": "OR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.82,
+        "reasoning": "Envelope spectrum dominant peak at 117.2 Hz is close to BPFO (105.9 Hz) with sidebands, and high kurtosis (5.96) with elevated crest factor (4.27) indicate outer race fault.",
+        "raw_response": "{\n  \"fault_type\": \"OR_007\",\n  \"matched_frequency_hz\": 105.9,\n  \"observed_peak_hz\": 117.2,\n  \"confidence\": 0.82,\n  \"reasoning\": \"Envelope spectrum dominant peak at 117.2 Hz is close to BPFO (105.9 Hz) with sidebands, and high kurtosis (5.96) with elevated crest factor (4.27) indicate outer race fault.\"\n}",
+        "signal_features": {
+          "rms": 1.130541,
+          "peak": 4.826877,
+          "crest_factor": 4.27,
+          "kurtosis": 5.955,
+          "envelope_top5_peaks_hz": [
+            [
+              117.2,
+              742.6
+            ],
+            [
+              93.8,
+              589.62
+            ],
+            [
+              210.9,
+              471.17
+            ],
+            [
+              70.3,
+              432.55
+            ],
+            [
+              140.6,
+              334.04
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              562.5,
+              23.35
+            ],
+            [
+              539.1,
+              22.39
+            ],
+            [
+              1593.8,
+              19.92
+            ],
+            [
+              1898.4,
+              19.83
+            ],
+            [
+              1687.5,
+              18.75
+            ],
+            [
+              515.6,
+              18.61
+            ],
+            [
+              1921.9,
+              17.0
+            ],
+            [
+              1875.0,
+              16.36
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1443,
+        "ground_truth": "Ball_007",
+        "predicted": "OR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.85,
+        "reasoning": "The FFT spectrum shows a dominant peak at 1125.0 Hz, which is approximately the 10th harmonic of the BPFO (10 × 105.9 = 1059 Hz, with slight deviation due to possible slip or resolution), and no clear",
+        "raw_response": "{\n  \"fault_type\": \"OR_007\",\n  \"matched_frequency_hz\": 105.9,\n  \"observed_peak_hz\": 1125.0,\n  \"confidence\": 0.85,\n  \"reasoning\": \"The FFT spectrum shows a dominant peak at 1125.0 Hz, which is approximately the 10th harmonic of the BPFO (10 × 105.9 = 1059 Hz, with slight deviation due to possible slip or resolution), and no clear BPFI or BSF harmonics dominate, indicating an outer race fault.\"\n}",
+        "signal_features": {
+          "rms": 0.142731,
+          "peak": 0.445394,
+          "crest_factor": 3.121,
+          "kurtosis": 3.058,
+          "envelope_top5_peaks_hz": [
+            [
+              46.9,
+              64.9
+            ],
+            [
+              257.8,
+              41.46
+            ],
+            [
+              375.0,
+              37.67
+            ],
+            [
+              23.4,
+              31.67
+            ],
+            [
+              164.1,
+              29.07
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              632.8,
+              16.44
+            ],
+            [
+              1125.0,
+              15.18
+            ],
+            [
+              351.6,
+              11.63
+            ],
+            [
+              562.5,
+              11.61
+            ],
+            [
+              960.9,
+              11.03
+            ],
+            [
+              515.6,
+              10.99
+            ],
+            [
+              492.2,
+              9.98
+            ],
+            [
+              585.9,
+              9.89
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1548,
+        "ground_truth": "Ball_021",
+        "predicted": "IR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.85,
+        "reasoning": "The envelope spectrum peak at 164.1 Hz closely matches the BPFI of 159.9 Hz, and the FFT also shows a peak at 164.1 Hz, indicating inner race fault with possible speed variation or sideband influence.",
+        "raw_response": "{\n  \"fault_type\": \"IR_007\",\n  \"matched_frequency_hz\": 159.9,\n  \"observed_peak_hz\": 164.1,\n  \"confidence\": 0.85,\n  \"reasoning\": \"The envelope spectrum peak at 164.1 Hz closely matches the BPFI of 159.9 Hz, and the FFT also shows a peak at 164.1 Hz, indicating inner race fault with possible speed variation or sideband influence.\"\n}",
+        "signal_features": {
+          "rms": 0.16379,
+          "peak": 0.504015,
+          "crest_factor": 3.077,
+          "kurtosis": 2.846,
+          "envelope_top5_peaks_hz": [
+            [
+              46.9,
+              74.93
+            ],
+            [
+              164.1,
+              50.18
+            ],
+            [
+              281.2,
+              46.56
+            ],
+            [
+              257.8,
+              35.87
+            ],
+            [
+              140.6,
+              34.83
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              1101.6,
+              32.26
+            ],
+            [
+              1031.2,
+              23.47
+            ],
+            [
+              960.9,
+              20.6
+            ],
+            [
+              1078.1,
+              20.37
+            ],
+            [
+              164.1,
+              16.98
+            ],
+            [
+              351.6,
+              14.68
+            ],
+            [
+              1195.3,
+              12.78
+            ],
+            [
+              703.1,
+              12.76
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1599,
+        "ground_truth": "Ball_014",
+        "predicted": "OR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.82,
+        "reasoning": "The envelope spectrum shows a dominant peak at 93.8 Hz, which is close to the BPFO of 105.9 Hz with a slight shift typical of outer race faults under slip, and harmonics appear near 2× (187.5 Hz absen",
+        "raw_response": "{\n  \"fault_type\": \"OR_014\",\n  \"matched_frequency_hz\": 105.9,\n  \"observed_peak_hz\": 93.8,\n  \"confidence\": 0.82,\n  \"reasoning\": \"The envelope spectrum shows a dominant peak at 93.8 Hz, which is close to the BPFO of 105.9 Hz with a slight shift typical of outer race faults under slip, and harmonics appear near 2× (187.5 Hz absent but 140.6 Hz aligns with BSF) and 3× (304.7 Hz near 317.7 Hz), while the high kurtosis and crest factor confirm an impulsive fault signature.\"\n}",
+        "signal_features": {
+          "rms": 0.108531,
+          "peak": 0.490663,
+          "crest_factor": 4.521,
+          "kurtosis": 4.457,
+          "envelope_top5_peaks_hz": [
+            [
+              93.8,
+              44.43
+            ],
+            [
+              46.9,
+              35.75
+            ],
+            [
+              140.6,
+              28.66
+            ],
+            [
+              304.7,
+              26.18
+            ],
+            [
+              328.1,
+              23.32
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              351.6,
+              46.97
+            ],
+            [
+              398.4,
+              22.1
+            ],
+            [
+              375.0,
+              21.51
+            ],
+            [
+              632.8,
+              17.09
+            ],
+            [
+              960.9,
+              16.41
+            ],
+            [
+              445.3,
+              15.09
+            ],
+            [
+              656.2,
+              13.9
+            ],
+            [
+              679.7,
+              13.64
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1673,
+        "ground_truth": "Ball_007",
+        "predicted": "OR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.85,
+        "reasoning": "The FFT peak at 1031.2 Hz is approximately 9.74× the BPFO (105.9 Hz), indicating outer race fault harmonics, while the envelope peak at 234.4 Hz (~2× BPFO) further supports this diagnosis.",
+        "raw_response": "{\n  \"fault_type\": \"OR_007\",\n  \"matched_frequency_hz\": 105.9,\n  \"observed_peak_hz\": 1031.2,\n  \"confidence\": 0.85,\n  \"reasoning\": \"The FFT peak at 1031.2 Hz is approximately 9.74× the BPFO (105.9 Hz), indicating outer race fault harmonics, while the envelope peak at 234.4 Hz (~2× BPFO) further supports this diagnosis.\"\n}",
+        "signal_features": {
+          "rms": 0.1402,
+          "peak": 0.451444,
+          "crest_factor": 3.22,
+          "kurtosis": 2.831,
+          "envelope_top5_peaks_hz": [
+            [
+              234.4,
+              37.23
+            ],
+            [
+              46.9,
+              33.85
+            ],
+            [
+              421.9,
+              27.78
+            ],
+            [
+              492.2,
+              27.46
+            ],
+            [
+              187.5,
+              26.79
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              1031.2,
+              18.43
+            ],
+            [
+              1101.6,
+              18.11
+            ],
+            [
+              351.6,
+              17.8
+            ],
+            [
+              703.1,
+              17.6
+            ],
+            [
+              632.8,
+              12.94
+            ],
+            [
+              960.9,
+              12.41
+            ],
+            [
+              679.7,
+              11.01
+            ],
+            [
+              492.2,
+              10.74
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1745,
+        "ground_truth": "Normal",
+        "predicted": "OR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.75,
+        "reasoning": "Envelope peak at 117.2 Hz is near BPFO (105.9 Hz) with ~10% deviation, and FFT shows harmonics around 3x–4x BPFO (351.6, 421.9 Hz), consistent with outer race fault.",
+        "raw_response": "{\n  \"fault_type\": \"OR_007\",\n  \"matched_frequency_hz\": 105.9,\n  \"observed_peak_hz\": 117.2,\n  \"confidence\": 0.75,\n  \"reasoning\": \"Envelope peak at 117.2 Hz is near BPFO (105.9 Hz) with ~10% deviation, and FFT shows harmonics around 3x–4x BPFO (351.6, 421.9 Hz), consistent with outer race fault.\"\n}",
+        "signal_features": {
+          "rms": 0.064038,
+          "peak": 0.183999,
+          "crest_factor": 2.873,
+          "kurtosis": 2.631,
+          "envelope_top5_peaks_hz": [
+            [
+              187.5,
+              12.9
+            ],
+            [
+              257.8,
+              9.37
+            ],
+            [
+              117.2,
+              7.93
+            ],
+            [
+              304.7,
+              7.92
+            ],
+            [
+              140.6,
+              7.67
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              351.6,
+              35.17
+            ],
+            [
+              375.0,
+              18.25
+            ],
+            [
+              421.9,
+              17.1
+            ],
+            [
+              1054.7,
+              14.56
+            ],
+            [
+              960.9,
+              11.5
+            ],
+            [
+              398.4,
+              11.09
+            ],
+            [
+              539.1,
+              9.59
+            ],
+            [
+              468.8,
+              8.95
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1798,
+        "ground_truth": "OR_014",
+        "predicted": "IR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.92,
+        "reasoning": "The dominant envelope peak at 164.1 Hz closely matches the inner race fault frequency (BPFI=159.9 Hz) with ~2.6% deviation, and the presence of sidebands around harmonics (e.g., 375 Hz ≈ 2×BPFI+shaft ",
+        "raw_response": "{\n  \"fault_type\": \"IR_014\",\n  \"matched_frequency_hz\": 159.9,\n  \"observed_peak_hz\": 164.1,\n  \"confidence\": 0.92,\n  \"reasoning\": \"The dominant envelope peak at 164.1 Hz closely matches the inner race fault frequency (BPFI=159.9 Hz) with ~2.6% deviation, and the presence of sidebands around harmonics (e.g., 375 Hz ≈ 2×BPFI+shaft speed) supports an inner race fault diagnosis.\"\n}",
+        "signal_features": {
+          "rms": 0.139553,
+          "peak": 0.446437,
+          "crest_factor": 3.199,
+          "kurtosis": 3.173,
+          "envelope_top5_peaks_hz": [
+            [
+              164.1,
+              48.45
+            ],
+            [
+              210.9,
+              47.61
+            ],
+            [
+              46.9,
+              41.31
+            ],
+            [
+              375.0,
+              31.25
+            ],
+            [
+              187.5,
+              29.42
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              960.9,
+              20.29
+            ],
+            [
+              375.0,
+              12.74
+            ],
+            [
+              468.8,
+              12.07
+            ],
+            [
+              164.1,
+              11.66
+            ],
+            [
+              421.9,
+              11.4
+            ],
+            [
+              632.8,
+              11.0
+            ],
+            [
+              726.6,
+              10.95
+            ],
+            [
+              679.7,
+              9.97
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1836,
+        "ground_truth": "Ball_021",
+        "predicted": "Ball_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.88,
+        "reasoning": "Envelope peak at 140.6 Hz matches BSF (139.2 Hz) with 1.0% deviation, and sidebands at 23.4 Hz and 46.9 Hz correspond to 2× and 4× FTF modulation, characteristic of a ball fault with 0.014-inch defect",
+        "raw_response": "Based on the envelope spectrum analysis, the dominant peak at 140.6 Hz is very close to the Ball Spin Frequency (BSF) of 139.2 Hz, and the harmonics at 23.4 Hz (2× FTF) and 46.9 Hz (4× FTF) indicate modulation by cage frequency. The RMS and kurtosis values suggest a developing fault rather than severe damage.\n\n```json\n{\n  \"fault_type\": \"Ball_014\",\n  \"matched_frequency_hz\": 139.2,\n  \"observed_peak_hz\": 140.6,\n  \"confidence\": 0.88,\n  \"reasoning\": \"Envelope peak at 140.6 Hz matches BSF (139.2 Hz) w",
+        "signal_features": {
+          "rms": 0.5198,
+          "peak": 1.695209,
+          "crest_factor": 3.261,
+          "kurtosis": 3.245,
+          "envelope_top5_peaks_hz": [
+            [
+              23.4,
+              303.14
+            ],
+            [
+              140.6,
+              194.79
+            ],
+            [
+              46.9,
+              182.51
+            ],
+            [
+              70.3,
+              180.2
+            ],
+            [
+              234.4,
+              132.44
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              1242.2,
+              21.96
+            ],
+            [
+              164.1,
+              18.06
+            ],
+            [
+              1101.6,
+              17.78
+            ],
+            [
+              351.6,
+              16.7
+            ],
+            [
+              632.8,
+              16.44
+            ],
+            [
+              960.9,
+              16.31
+            ],
+            [
+              1125.0,
+              16.07
+            ],
+            [
+              1945.3,
+              15.8
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1839,
+        "ground_truth": "IR_021",
+        "predicted": "IR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.85,
+        "reasoning": "The dominant envelope peak at 164.1 Hz closely matches the inner race fault frequency BPFI of 159.9 Hz with sidebands visible, and the elevated RMS and crest factor indicate a developing fault.",
+        "raw_response": "{\n  \"fault_type\": \"IR_007\",\n  \"matched_frequency_hz\": 159.9,\n  \"observed_peak_hz\": 164.1,\n  \"confidence\": 0.85,\n  \"reasoning\": \"The dominant envelope peak at 164.1 Hz closely matches the inner race fault frequency BPFI of 159.9 Hz with sidebands visible, and the elevated RMS and crest factor indicate a developing fault.\"\n}",
+        "signal_features": {
+          "rms": 0.574944,
+          "peak": 2.352764,
+          "crest_factor": 4.092,
+          "kurtosis": 3.497,
+          "envelope_top5_peaks_hz": [
+            [
+              164.1,
+              263.61
+            ],
+            [
+              23.4,
+              221.68
+            ],
+            [
+              93.8,
+              211.33
+            ],
+            [
+              187.5,
+              202.79
+            ],
+            [
+              46.9,
+              163.23
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              445.3,
+              68.85
+            ],
+            [
+              1945.3,
+              41.49
+            ],
+            [
+              539.1,
+              40.39
+            ],
+            [
+              421.9,
+              40.07
+            ],
+            [
+              1734.4,
+              33.29
+            ],
+            [
+              1781.2,
+              33.0
+            ],
+            [
+              1476.6,
+              32.75
+            ],
+            [
+              1898.4,
+              31.92
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1846,
+        "ground_truth": "Ball_007",
+        "predicted": "Ball_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.88,
+        "reasoning": "Envelope peak at 140.6 Hz closely matches BSF (139.2 Hz) with only 1% deviation, and the FFT shows high-frequency harmonics consistent with ball defect impacts.",
+        "raw_response": "{\n  \"fault_type\": \"Ball_007\",\n  \"matched_frequency_hz\": 139.2,\n  \"observed_peak_hz\": 140.6,\n  \"confidence\": 0.88,\n  \"reasoning\": \"Envelope peak at 140.6 Hz closely matches BSF (139.2 Hz) with only 1% deviation, and the FFT shows high-frequency harmonics consistent with ball defect impacts.\"\n}",
+        "signal_features": {
+          "rms": 0.153035,
+          "peak": 0.550953,
+          "crest_factor": 3.6,
+          "kurtosis": 3.299,
+          "envelope_top5_peaks_hz": [
+            [
+              70.3,
+              67.05
+            ],
+            [
+              234.4,
+              50.5
+            ],
+            [
+              93.8,
+              48.15
+            ],
+            [
+              117.2,
+              31.97
+            ],
+            [
+              140.6,
+              31.56
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              351.6,
+              22.63
+            ],
+            [
+              960.9,
+              21.31
+            ],
+            [
+              1101.6,
+              17.54
+            ],
+            [
+              726.6,
+              17.35
+            ],
+            [
+              1078.1,
+              16.74
+            ],
+            [
+              1031.2,
+              15.58
+            ],
+            [
+              539.1,
+              12.85
+            ],
+            [
+              492.2,
+              11.36
+            ]
+          ]
+        }
+      }
+    ],
+    "Model_D": [
+      {
+        "sample": 136,
+        "ground_truth": "Ball_014",
+        "predicted": "Ball_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 1.0,
+        "reasoning": "Envelope peak at 117.2 Hz falls within 15% of BSF (139.2 Hz), indicating ball defect modulation at 2×BSF-FTF sideband (117.2 ≈ 2×139.2 - 11.8×13.7), confirming ball fault with high confidence.",
+        "raw_response": "{\"fault_type\": \"Ball_014\", \"matched_frequency_hz\": 139.2, \"observed_peak_hz\": 117.2, \"confidence\": 1.00, \"reasoning\": \"Envelope peak at 117.2 Hz falls within 15% of BSF (139.2 Hz), indicating ball defect modulation at 2×BSF-FTF sideband (117.2 ≈ 2×139.2 - 11.8×13.7), confirming ball fault with high confidence.\"}",
+        "signal_features": {
+          "rms": 0.164063,
+          "peak": 1.000937,
+          "crest_factor": 6.101,
+          "kurtosis": 9.151,
+          "envelope_top5_peaks_hz": [
+            [
+              23.4,
+              100.2
+            ],
+            [
+              117.2,
+              84.81
+            ],
+            [
+              93.8,
+              81.87
+            ],
+            [
+              70.3,
+              60.2
+            ],
+            [
+              234.4,
+              56.33
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              351.6,
+              49.86
+            ],
+            [
+              328.1,
+              24.06
+            ],
+            [
+              375.0,
+              21.77
+            ],
+            [
+              539.1,
+              17.11
+            ],
+            [
+              960.9,
+              16.33
+            ],
+            [
+              1031.2,
+              15.72
+            ],
+            [
+              703.1,
+              15.64
+            ],
+            [
+              164.1,
+              14.52
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 163,
+        "ground_truth": "OR_014",
+        "predicted": "Ball_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": false,
+        "ceea_correct_severity": false,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.85,
+        "reasoning": "Envelope peak at 140.6 Hz matches BSF (139.2 Hz) within 1.0% deviation, confirming ball defect with strong spectral evidence.",
+        "raw_response": "{\"fault_type\": \"Ball_007\", \"matched_frequency_hz\": 139.2, \"observed_peak_hz\": 140.6, \"confidence\": 0.85, \"reasoning\": \"Envelope peak at 140.6 Hz matches BSF (139.2 Hz) within 1.0% deviation, confirming ball defect with strong spectral evidence.\"}",
+        "signal_features": {
+          "rms": 0.125596,
+          "peak": 0.400959,
+          "crest_factor": 3.192,
+          "kurtosis": 3.088,
+          "envelope_top5_peaks_hz": [
+            [
+              187.5,
+              54.24
+            ],
+            [
+              93.8,
+              38.81
+            ],
+            [
+              445.3,
+              32.41
+            ],
+            [
+              70.3,
+              26.66
+            ],
+            [
+              140.6,
+              24.74
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              539.1,
+              18.85
+            ],
+            [
+              351.6,
+              16.01
+            ],
+            [
+              726.6,
+              16.0
+            ],
+            [
+              398.4,
+              12.3
+            ],
+            [
+              632.8,
+              11.63
+            ],
+            [
+              164.1,
+              11.24
+            ],
+            [
+              679.7,
+              10.39
+            ],
+            [
+              562.5,
+              10.25
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 245,
+        "ground_truth": "Ball_007",
+        "predicted": "Ball_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.68,
+        "reasoning": "Ball fault diagnosed by MSCNN with 67.69% confidence; no envelope peak within ±15% of BSF (139.2 Hz), so relying on learned MSCNN features from vibration signatures rather than direct spectral confirm",
+        "raw_response": "{\"fault_type\": \"Ball_007\", \"matched_frequency_hz\": 139.2, \"observed_peak_hz\": 0, \"confidence\": 0.68, \"reasoning\": \"Ball fault diagnosed by MSCNN with 67.69% confidence; no envelope peak within ±15% of BSF (139.2 Hz), so relying on learned MSCNN features from vibration signatures rather than direct spectral confirmation.\"}",
+        "signal_features": {
+          "rms": 0.149457,
+          "peak": 0.467507,
+          "crest_factor": 3.128,
+          "kurtosis": 2.839,
+          "envelope_top5_peaks_hz": [
+            [
+              93.8,
+              55.03
+            ],
+            [
+              70.3,
+              35.31
+            ],
+            [
+              46.9,
+              34.96
+            ],
+            [
+              117.2,
+              32.62
+            ],
+            [
+              492.2,
+              28.69
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              1125.0,
+              20.76
+            ],
+            [
+              1101.6,
+              16.31
+            ],
+            [
+              632.8,
+              14.93
+            ],
+            [
+              1031.2,
+              14.74
+            ],
+            [
+              703.1,
+              13.24
+            ],
+            [
+              375.0,
+              12.84
+            ],
+            [
+              960.9,
+              12.19
+            ],
+            [
+              351.6,
+              10.91
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 273,
+        "ground_truth": "OR_014",
+        "predicted": "OR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.92,
+        "reasoning": "No envelope peak within ±15% of BPFO (105.9 Hz); nearest peak at 140.6 Hz exceeds tolerance. Limited spectral evidence for outer race fault, relying on MSCNN learned features.",
+        "raw_response": "{\"fault_type\": \"OR_014\", \"matched_frequency_hz\": 105.9, \"observed_peak_hz\": 0, \"confidence\": 0.92, \"reasoning\": \"No envelope peak within ±15% of BPFO (105.9 Hz); nearest peak at 140.6 Hz exceeds tolerance. Limited spectral evidence for outer race fault, relying on MSCNN learned features.\"}",
+        "signal_features": {
+          "rms": 0.142003,
+          "peak": 0.419734,
+          "crest_factor": 2.956,
+          "kurtosis": 2.923,
+          "envelope_top5_peaks_hz": [
+            [
+              46.9,
+              64.94
+            ],
+            [
+              23.4,
+              45.74
+            ],
+            [
+              375.0,
+              34.58
+            ],
+            [
+              398.4,
+              29.33
+            ],
+            [
+              140.6,
+              28.52
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              539.1,
+              18.81
+            ],
+            [
+              960.9,
+              18.39
+            ],
+            [
+              351.6,
+              13.21
+            ],
+            [
+              632.8,
+              12.34
+            ],
+            [
+              703.1,
+              11.4
+            ],
+            [
+              164.1,
+              10.65
+            ],
+            [
+              515.6,
+              10.49
+            ],
+            [
+              375.0,
+              10.37
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 303,
+        "ground_truth": "IR_014",
+        "predicted": "IR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 1.0,
+        "reasoning": "Envelope peak at 164.1 Hz matches BPFI (159.9 Hz) within 2.6% deviation, confirming inner race defect with sideband modulation around shaft harmonics.",
+        "raw_response": "{\"fault_type\": \"IR_014\", \"matched_frequency_hz\": 159.9, \"observed_peak_hz\": 164.1, \"confidence\": 1.0, \"reasoning\": \"Envelope peak at 164.1 Hz matches BPFI (159.9 Hz) within 2.6% deviation, confirming inner race defect with sideband modulation around shaft harmonics.\"}",
+        "signal_features": {
+          "rms": 0.213431,
+          "peak": 1.027014,
+          "crest_factor": 4.812,
+          "kurtosis": 4.599,
+          "envelope_top5_peaks_hz": [
+            [
+              23.4,
+              122.33
+            ],
+            [
+              164.1,
+              48.75
+            ],
+            [
+              117.2,
+              40.59
+            ],
+            [
+              70.3,
+              34.51
+            ],
+            [
+              375.0,
+              25.51
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              1804.7,
+              42.97
+            ],
+            [
+              1054.7,
+              40.02
+            ],
+            [
+              1078.1,
+              39.14
+            ],
+            [
+              1031.2,
+              35.98
+            ],
+            [
+              351.6,
+              31.45
+            ],
+            [
+              1382.8,
+              28.83
+            ],
+            [
+              1781.2,
+              27.28
+            ],
+            [
+              398.4,
+              27.17
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 326,
+        "ground_truth": "OR_007",
+        "predicted": "OR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 1.0,
+        "reasoning": "Envelope peak at 117.2 Hz is within +10.7% of BPFO (105.9 Hz), confirming outer race defect with strong amplitude modulation at the characteristic ball-pass frequency.",
+        "raw_response": "{\"fault_type\": \"OR_007\", \"matched_frequency_hz\": 105.9, \"observed_peak_hz\": 117.2, \"confidence\": 1.0, \"reasoning\": \"Envelope peak at 117.2 Hz is within +10.7% of BPFO (105.9 Hz), confirming outer race defect with strong amplitude modulation at the characteristic ball-pass frequency.\"}",
+        "signal_features": {
+          "rms": 1.171329,
+          "peak": 4.884052,
+          "crest_factor": 4.17,
+          "kurtosis": 6.471,
+          "envelope_top5_peaks_hz": [
+            [
+              117.2,
+              838.44
+            ],
+            [
+              93.8,
+              611.39
+            ],
+            [
+              210.9,
+              548.98
+            ],
+            [
+              421.9,
+              452.15
+            ],
+            [
+              140.6,
+              376.83
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              492.2,
+              34.97
+            ],
+            [
+              1593.8,
+              31.87
+            ],
+            [
+              1898.4,
+              29.62
+            ],
+            [
+              1804.7,
+              24.81
+            ],
+            [
+              515.6,
+              24.66
+            ],
+            [
+              1992.2,
+              20.67
+            ],
+            [
+              421.9,
+              20.62
+            ],
+            [
+              1382.8,
+              20.0
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 335,
+        "ground_truth": "Normal",
+        "predicted": "Normal",
+        "pcvr_violation": false,
+        "pcvr_reason": "Normal diagnosis",
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 1.0,
+        "reasoning": "No envelope peaks align with BPFO (105.9 Hz), BPFI (159.9 Hz), or BSF (139.2 Hz) within ±15% tolerance, confirming absence of characteristic bearing fault signatures and supporting the perception laye",
+        "raw_response": "{\"fault_type\": \"Normal\", \"matched_frequency_hz\": 0, \"observed_peak_hz\": 0, \"confidence\": 1.00, \"reasoning\": \"No envelope peaks align with BPFO (105.9 Hz), BPFI (159.9 Hz), or BSF (139.2 Hz) within ±15% tolerance, confirming absence of characteristic bearing fault signatures and supporting the perception layer's Normal diagnosis.\"}",
+        "signal_features": {
+          "rms": 0.062923,
+          "peak": 0.196516,
+          "crest_factor": 3.123,
+          "kurtosis": 2.768,
+          "envelope_top5_peaks_hz": [
+            [
+              117.2,
+              18.03
+            ],
+            [
+              93.8,
+              10.65
+            ],
+            [
+              70.3,
+              10.01
+            ],
+            [
+              187.5,
+              7.25
+            ],
+            [
+              351.6,
+              7.17
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              351.6,
+              27.33
+            ],
+            [
+              375.0,
+              15.34
+            ],
+            [
+              632.8,
+              15.24
+            ],
+            [
+              421.9,
+              12.55
+            ],
+            [
+              539.1,
+              11.84
+            ],
+            [
+              1054.7,
+              10.95
+            ],
+            [
+              960.9,
+              10.85
+            ],
+            [
+              398.4,
+              10.35
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 496,
+        "ground_truth": "OR_014",
+        "predicted": "OR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.94,
+        "reasoning": "Envelope peak at 93.8 Hz falls within 11.4% of BPFO (105.9 Hz), supporting outer race defect with modulation sidebands around 351.6 Hz (3.3× BPFO).",
+        "raw_response": "{\"fault_type\": \"OR_014\", \"matched_frequency_hz\": 105.9, \"observed_peak_hz\": 93.8, \"confidence\": 0.94, \"reasoning\": \"Envelope peak at 93.8 Hz falls within 11.4% of BPFO (105.9 Hz), supporting outer race defect with modulation sidebands around 351.6 Hz (3.3× BPFO).\"}",
+        "signal_features": {
+          "rms": 0.122557,
+          "peak": 0.458954,
+          "crest_factor": 3.745,
+          "kurtosis": 3.137,
+          "envelope_top5_peaks_hz": [
+            [
+              351.6,
+              33.53
+            ],
+            [
+              234.4,
+              33.05
+            ],
+            [
+              93.8,
+              27.38
+            ],
+            [
+              70.3,
+              25.69
+            ],
+            [
+              492.2,
+              24.2
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              351.6,
+              14.51
+            ],
+            [
+              726.6,
+              14.37
+            ],
+            [
+              164.1,
+              14.25
+            ],
+            [
+              515.6,
+              11.94
+            ],
+            [
+              398.4,
+              11.75
+            ],
+            [
+              679.7,
+              11.08
+            ],
+            [
+              1031.2,
+              10.12
+            ],
+            [
+              656.2,
+              9.83
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 694,
+        "ground_truth": "OR_014",
+        "predicted": "OR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.82,
+        "reasoning": "No envelope peak within ±15% of BPFO (105.9 Hz); limited spectral evidence, relying on MSCNN features for outer race fault detection.",
+        "raw_response": "{\"fault_type\": \"OR_014\", \"matched_frequency_hz\": 105.9, \"observed_peak_hz\": 0, \"confidence\": 0.82, \"reasoning\": \"No envelope peak within ±15% of BPFO (105.9 Hz); limited spectral evidence, relying on MSCNN features for outer race fault detection.\"}",
+        "signal_features": {
+          "rms": 0.139124,
+          "peak": 0.522582,
+          "crest_factor": 3.756,
+          "kurtosis": 3.131,
+          "envelope_top5_peaks_hz": [
+            [
+              46.9,
+              55.37
+            ],
+            [
+              23.4,
+              39.69
+            ],
+            [
+              421.9,
+              31.28
+            ],
+            [
+              468.8,
+              30.06
+            ],
+            [
+              164.1,
+              28.18
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              539.1,
+              19.87
+            ],
+            [
+              351.6,
+              18.79
+            ],
+            [
+              960.9,
+              17.8
+            ],
+            [
+              445.3,
+              12.43
+            ],
+            [
+              164.1,
+              11.3
+            ],
+            [
+              632.8,
+              10.57
+            ],
+            [
+              1031.2,
+              9.63
+            ],
+            [
+              492.2,
+              9.59
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 740,
+        "ground_truth": "Ball_021",
+        "predicted": "Ball_021",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 1.0,
+        "reasoning": "Envelope peak at 164.1 Hz deviates +17.9% from BSF (139.2 Hz), slightly outside ±15% tolerance, but FFT peak at 164.1 Hz and envelope peak at 23.4 Hz (near 2×FTF=23.6 Hz) provide supporting modulation",
+        "raw_response": "{\"fault_type\": \"Ball_021\", \"matched_frequency_hz\": 139.2, \"observed_peak_hz\": 164.1, \"confidence\": 1.00, \"reasoning\": \"Envelope peak at 164.1 Hz deviates +17.9% from BSF (139.2 Hz), slightly outside ±15% tolerance, but FFT peak at 164.1 Hz and envelope peak at 23.4 Hz (near 2×FTF=23.6 Hz) provide supporting modulation evidence for a ball fault; diagnosis relies primarily on high-confidence MSCNN features.\"}",
+        "signal_features": {
+          "rms": 0.17485,
+          "peak": 0.545738,
+          "crest_factor": 3.121,
+          "kurtosis": 3.085,
+          "envelope_top5_peaks_hz": [
+            [
+              23.4,
+              71.68
+            ],
+            [
+              210.9,
+              62.44
+            ],
+            [
+              164.1,
+              59.36
+            ],
+            [
+              257.8,
+              56.52
+            ],
+            [
+              187.5,
+              48.03
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              960.9,
+              22.93
+            ],
+            [
+              351.6,
+              17.42
+            ],
+            [
+              1429.7,
+              15.86
+            ],
+            [
+              632.8,
+              14.59
+            ],
+            [
+              1101.6,
+              11.79
+            ],
+            [
+              164.1,
+              11.56
+            ],
+            [
+              1406.2,
+              11.04
+            ],
+            [
+              375.0,
+              10.42
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 748,
+        "ground_truth": "OR_014",
+        "predicted": "OR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.99,
+        "reasoning": "Envelope peak at 117.2 Hz falls within +10.7% of BPFO (105.9 Hz), confirming outer race defect modulation at shaft speed sidebands.",
+        "raw_response": "{\"fault_type\": \"OR_014\", \"matched_frequency_hz\": 105.9, \"observed_peak_hz\": 117.2, \"confidence\": 0.99, \"reasoning\": \"Envelope peak at 117.2 Hz falls within +10.7% of BPFO (105.9 Hz), confirming outer race defect modulation at shaft speed sidebands.\"}",
+        "signal_features": {
+          "rms": 0.136054,
+          "peak": 0.590382,
+          "crest_factor": 4.339,
+          "kurtosis": 4.211,
+          "envelope_top5_peaks_hz": [
+            [
+              23.4,
+              60.11
+            ],
+            [
+              117.2,
+              54.46
+            ],
+            [
+              187.5,
+              44.96
+            ],
+            [
+              281.2,
+              34.77
+            ],
+            [
+              210.9,
+              33.97
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              632.8,
+              19.94
+            ],
+            [
+              960.9,
+              16.66
+            ],
+            [
+              539.1,
+              16.54
+            ],
+            [
+              726.6,
+              16.03
+            ],
+            [
+              164.1,
+              15.49
+            ],
+            [
+              351.6,
+              15.3
+            ],
+            [
+              445.3,
+              11.34
+            ],
+            [
+              1031.2,
+              10.22
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 818,
+        "ground_truth": "IR_021",
+        "predicted": "IR_021",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.9994,
+        "reasoning": "Envelope peak at 164.1 Hz matches BPFI (159.9 Hz) within 2.6% deviation, confirming inner race defect with strong 299.33 amplitude; second harmonic at 328.1 Hz (2× BPFI ≈ 319.8 Hz, 2.6% deviation) pro",
+        "raw_response": "{\"fault_type\": \"IR_021\", \"matched_frequency_hz\": 159.9, \"observed_peak_hz\": 164.1, \"confidence\": 0.9994, \"reasoning\": \"Envelope peak at 164.1 Hz matches BPFI (159.9 Hz) within 2.6% deviation, confirming inner race defect with strong 299.33 amplitude; second harmonic at 328.1 Hz (2× BPFI ≈ 319.8 Hz, 2.6% deviation) provides additional spectral evidence.\"}",
+        "signal_features": {
+          "rms": 0.762827,
+          "peak": 3.417746,
+          "crest_factor": 4.48,
+          "kurtosis": 4.731,
+          "envelope_top5_peaks_hz": [
+            [
+              70.3,
+              455.04
+            ],
+            [
+              164.1,
+              299.33
+            ],
+            [
+              328.1,
+              264.44
+            ],
+            [
+              93.8,
+              221.83
+            ],
+            [
+              46.9,
+              218.45
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              445.3,
+              82.5
+            ],
+            [
+              609.4,
+              74.71
+            ],
+            [
+              515.6,
+              54.88
+            ],
+            [
+              1968.8,
+              42.3
+            ],
+            [
+              1710.9,
+              37.57
+            ],
+            [
+              562.5,
+              35.25
+            ],
+            [
+              1945.3,
+              31.01
+            ],
+            [
+              1734.4,
+              30.64
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 940,
+        "ground_truth": "OR_014",
+        "predicted": "OR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.94,
+        "reasoning": "No envelope peak found within ±15% of BPFO (105.9 Hz); diagnosis relies on MSCNN-LSTM-Attention features with 93.62% confidence, limited direct spectral confirmation for outer race fault.",
+        "raw_response": "{\"fault_type\": \"OR_014\", \"matched_frequency_hz\": 105.9, \"observed_peak_hz\": 0, \"confidence\": 0.94, \"reasoning\": \"No envelope peak found within ±15% of BPFO (105.9 Hz); diagnosis relies on MSCNN-LSTM-Attention features with 93.62% confidence, limited direct spectral confirmation for outer race fault.\"}",
+        "signal_features": {
+          "rms": 0.134835,
+          "peak": 0.446854,
+          "crest_factor": 3.314,
+          "kurtosis": 2.824,
+          "envelope_top5_peaks_hz": [
+            [
+              23.4,
+              30.72
+            ],
+            [
+              70.3,
+              30.13
+            ],
+            [
+              304.7,
+              28.87
+            ],
+            [
+              375.0,
+              28.15
+            ],
+            [
+              210.9,
+              25.12
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              960.9,
+              17.5
+            ],
+            [
+              539.1,
+              16.54
+            ],
+            [
+              445.3,
+              14.93
+            ],
+            [
+              703.1,
+              14.83
+            ],
+            [
+              164.1,
+              13.71
+            ],
+            [
+              351.6,
+              12.93
+            ],
+            [
+              656.2,
+              10.37
+            ],
+            [
+              515.6,
+              10.27
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 996,
+        "ground_truth": "IR_007",
+        "predicted": "IR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 1.0,
+        "reasoning": "Envelope peak at 164.1 Hz matches BPFI (159.9 Hz) within 2.6% deviation, confirming inner race defect with strong amplitude modulation at characteristic fault frequency.",
+        "raw_response": "{\"fault_type\": \"IR_007\", \"matched_frequency_hz\": 159.9, \"observed_peak_hz\": 164.1, \"confidence\": 1.0, \"reasoning\": \"Envelope peak at 164.1 Hz matches BPFI (159.9 Hz) within 2.6% deviation, confirming inner race defect with strong amplitude modulation at characteristic fault frequency.\"}",
+        "signal_features": {
+          "rms": 0.274687,
+          "peak": 1.42526,
+          "crest_factor": 5.189,
+          "kurtosis": 7.256,
+          "envelope_top5_peaks_hz": [
+            [
+              164.1,
+              176.68
+            ],
+            [
+              328.1,
+              78.17
+            ],
+            [
+              117.2,
+              67.93
+            ],
+            [
+              46.9,
+              59.06
+            ],
+            [
+              257.8,
+              57.54
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              609.4,
+              79.61
+            ],
+            [
+              1406.2,
+              54.3
+            ],
+            [
+              1945.3,
+              48.66
+            ],
+            [
+              1453.1,
+              47.68
+            ],
+            [
+              1242.2,
+              44.31
+            ],
+            [
+              1617.2,
+              43.01
+            ],
+            [
+              1476.6,
+              37.53
+            ],
+            [
+              1781.2,
+              37.4
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1068,
+        "ground_truth": "OR_021",
+        "predicted": "OR_021",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 1.0,
+        "reasoning": "Envelope peak at 117.2 Hz falls within +10.7% of BPFO (105.9 Hz), confirming outer race defect modulation at shaft speed sidebands.",
+        "raw_response": "{\"fault_type\": \"OR_021\", \"matched_frequency_hz\": 105.9, \"observed_peak_hz\": 117.2, \"confidence\": 1.0, \"reasoning\": \"Envelope peak at 117.2 Hz falls within +10.7% of BPFO (105.9 Hz), confirming outer race defect modulation at shaft speed sidebands.\"}",
+        "signal_features": {
+          "rms": 0.572531,
+          "peak": 3.9438,
+          "crest_factor": 6.888,
+          "kurtosis": 17.845,
+          "envelope_top5_peaks_hz": [
+            [
+              23.4,
+              423.59
+            ],
+            [
+              93.8,
+              344.12
+            ],
+            [
+              117.2,
+              295.81
+            ],
+            [
+              46.9,
+              269.93
+            ],
+            [
+              70.3,
+              245.67
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              585.9,
+              116.31
+            ],
+            [
+              609.4,
+              98.13
+            ],
+            [
+              539.1,
+              71.49
+            ],
+            [
+              515.6,
+              59.76
+            ],
+            [
+              468.8,
+              56.94
+            ],
+            [
+              1265.6,
+              53.78
+            ],
+            [
+              1242.2,
+              52.32
+            ],
+            [
+              679.7,
+              39.48
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1103,
+        "ground_truth": "IR_007",
+        "predicted": "IR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 1.0,
+        "reasoning": "Envelope peak at 164.1 Hz is within 2.6% of BPFI (159.9 Hz), confirming inner race fault with strong amplitude modulation at the characteristic defect frequency.",
+        "raw_response": "{\"fault_type\": \"IR_007\", \"matched_frequency_hz\": 159.9, \"observed_peak_hz\": 164.1, \"confidence\": 1.0, \"reasoning\": \"Envelope peak at 164.1 Hz is within 2.6% of BPFI (159.9 Hz), confirming inner race fault with strong amplitude modulation at the characteristic defect frequency.\"}",
+        "signal_features": {
+          "rms": 0.28122,
+          "peak": 1.548135,
+          "crest_factor": 5.505,
+          "kurtosis": 7.771,
+          "envelope_top5_peaks_hz": [
+            [
+              164.1,
+              179.09
+            ],
+            [
+              328.1,
+              83.65
+            ],
+            [
+              70.3,
+              65.04
+            ],
+            [
+              304.7,
+              64.39
+            ],
+            [
+              281.2,
+              60.59
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              609.4,
+              66.87
+            ],
+            [
+              1617.2,
+              47.11
+            ],
+            [
+              1476.6,
+              46.02
+            ],
+            [
+              1945.3,
+              45.46
+            ],
+            [
+              1406.2,
+              43.95
+            ],
+            [
+              1242.2,
+              43.8
+            ],
+            [
+              1453.1,
+              42.93
+            ],
+            [
+              1781.2,
+              41.86
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1147,
+        "ground_truth": "IR_014",
+        "predicted": "IR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 1.0,
+        "reasoning": "Inner race fault BPFI=159.9 Hz confirmed by envelope peak at 164.1 Hz (2.6% deviation, within ±15% tolerance), consistent with 0.014-inch inner race defect on SKF 6205 at 1772 RPM.",
+        "raw_response": "{\"fault_type\": \"IR_014\", \"matched_frequency_hz\": 159.9, \"observed_peak_hz\": 164.1, \"confidence\": 1.0, \"reasoning\": \"Inner race fault BPFI=159.9 Hz confirmed by envelope peak at 164.1 Hz (2.6% deviation, within ±15% tolerance), consistent with 0.014-inch inner race defect on SKF 6205 at 1772 RPM.\"}",
+        "signal_features": {
+          "rms": 0.17139,
+          "peak": 0.680086,
+          "crest_factor": 3.968,
+          "kurtosis": 3.779,
+          "envelope_top5_peaks_hz": [
+            [
+              23.4,
+              45.95
+            ],
+            [
+              70.3,
+              45.36
+            ],
+            [
+              164.1,
+              32.62
+            ],
+            [
+              93.8,
+              28.17
+            ],
+            [
+              140.6,
+              21.33
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              1078.1,
+              53.07
+            ],
+            [
+              1804.7,
+              42.88
+            ],
+            [
+              1054.7,
+              41.2
+            ],
+            [
+              1031.2,
+              41.02
+            ],
+            [
+              609.4,
+              36.52
+            ],
+            [
+              1828.1,
+              31.47
+            ],
+            [
+              351.6,
+              31.13
+            ],
+            [
+              1382.8,
+              27.56
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1211,
+        "ground_truth": "OR_021",
+        "predicted": "OR_021",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.99,
+        "reasoning": "Envelope peak at 117.2 Hz is within 10.7% of BPFO (105.9 Hz), confirming outer race defect with sideband modulation at 23.4 Hz (2× fr) indicating rotor load variation.",
+        "raw_response": "{\"fault_type\": \"OR_021\", \"matched_frequency_hz\": 105.9, \"observed_peak_hz\": 117.2, \"confidence\": 0.99, \"reasoning\": \"Envelope peak at 117.2 Hz is within 10.7% of BPFO (105.9 Hz), confirming outer race defect with sideband modulation at 23.4 Hz (2× fr) indicating rotor load variation.\"}",
+        "signal_features": {
+          "rms": 0.491751,
+          "peak": 2.776101,
+          "crest_factor": 5.645,
+          "kurtosis": 9.469,
+          "envelope_top5_peaks_hz": [
+            [
+              117.2,
+              297.0
+            ],
+            [
+              93.8,
+              264.53
+            ],
+            [
+              23.4,
+              193.47
+            ],
+            [
+              234.4,
+              177.54
+            ],
+            [
+              46.9,
+              148.6
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              609.4,
+              73.68
+            ],
+            [
+              585.9,
+              73.32
+            ],
+            [
+              562.5,
+              70.26
+            ],
+            [
+              539.1,
+              61.28
+            ],
+            [
+              1242.2,
+              56.63
+            ],
+            [
+              1265.6,
+              44.02
+            ],
+            [
+              656.2,
+              43.12
+            ],
+            [
+              492.2,
+              42.34
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1242,
+        "ground_truth": "OR_014",
+        "predicted": "OR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.94,
+        "reasoning": "Envelope peak at 210.9 Hz matches 2× BPFO (211.8 Hz, within 0.4% error), confirming outer race defect with strong harmonic evidence.",
+        "raw_response": "{\"fault_type\": \"OR_014\", \"matched_frequency_hz\": 105.9, \"observed_peak_hz\": 210.9, \"confidence\": 0.94, \"reasoning\": \"Envelope peak at 210.9 Hz matches 2× BPFO (211.8 Hz, within 0.4% error), confirming outer race defect with strong harmonic evidence.\"}",
+        "signal_features": {
+          "rms": 0.132617,
+          "peak": 0.402628,
+          "crest_factor": 3.036,
+          "kurtosis": 2.602,
+          "envelope_top5_peaks_hz": [
+            [
+              210.9,
+              36.63
+            ],
+            [
+              23.4,
+              31.36
+            ],
+            [
+              492.2,
+              25.61
+            ],
+            [
+              164.1,
+              25.47
+            ],
+            [
+              234.4,
+              23.62
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              351.6,
+              16.46
+            ],
+            [
+              632.8,
+              15.45
+            ],
+            [
+              960.9,
+              15.42
+            ],
+            [
+              726.6,
+              14.05
+            ],
+            [
+              703.1,
+              11.09
+            ],
+            [
+              164.1,
+              11.04
+            ],
+            [
+              398.4,
+              10.95
+            ],
+            [
+              656.2,
+              10.8
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1348,
+        "ground_truth": "OR_014",
+        "predicted": "OR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.86,
+        "reasoning": "Envelope peak at 93.8 Hz falls within 15% of BPFO (105.9 Hz), supporting outer race defect; MSCNN confidence is high despite slight frequency deviation likely due to slip or speed variation.",
+        "raw_response": "{\"fault_type\": \"OR_014\", \"matched_frequency_hz\": 105.9, \"observed_peak_hz\": 93.8, \"confidence\": 0.86, \"reasoning\": \"Envelope peak at 93.8 Hz falls within 15% of BPFO (105.9 Hz), supporting outer race defect; MSCNN confidence is high despite slight frequency deviation likely due to slip or speed variation.\"}",
+        "signal_features": {
+          "rms": 0.129955,
+          "peak": 0.432668,
+          "crest_factor": 3.329,
+          "kurtosis": 3.181,
+          "envelope_top5_peaks_hz": [
+            [
+              93.8,
+              36.87
+            ],
+            [
+              468.8,
+              33.3
+            ],
+            [
+              164.1,
+              32.33
+            ],
+            [
+              46.9,
+              31.74
+            ],
+            [
+              23.4,
+              29.92
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              960.9,
+              19.19
+            ],
+            [
+              351.6,
+              18.36
+            ],
+            [
+              539.1,
+              15.41
+            ],
+            [
+              421.9,
+              14.91
+            ],
+            [
+              515.6,
+              12.49
+            ],
+            [
+              164.1,
+              11.33
+            ],
+            [
+              609.4,
+              10.12
+            ],
+            [
+              703.1,
+              8.81
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1406,
+        "ground_truth": "OR_007",
+        "predicted": "OR_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 1.0,
+        "reasoning": "Envelope peak at 117.2 Hz is within 10.7% of BPFO (105.9 Hz), confirming outer race defect with high amplitude 742.6, consistent with periodic impact modulation at shaft speed sidebands.",
+        "raw_response": "{\"fault_type\": \"OR_007\", \"matched_frequency_hz\": 105.9, \"observed_peak_hz\": 117.2, \"confidence\": 1.0, \"reasoning\": \"Envelope peak at 117.2 Hz is within 10.7% of BPFO (105.9 Hz), confirming outer race defect with high amplitude 742.6, consistent with periodic impact modulation at shaft speed sidebands.\"}",
+        "signal_features": {
+          "rms": 1.130541,
+          "peak": 4.826877,
+          "crest_factor": 4.27,
+          "kurtosis": 5.955,
+          "envelope_top5_peaks_hz": [
+            [
+              117.2,
+              742.6
+            ],
+            [
+              93.8,
+              589.62
+            ],
+            [
+              210.9,
+              471.17
+            ],
+            [
+              70.3,
+              432.55
+            ],
+            [
+              140.6,
+              334.04
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              562.5,
+              23.35
+            ],
+            [
+              539.1,
+              22.39
+            ],
+            [
+              1593.8,
+              19.92
+            ],
+            [
+              1898.4,
+              19.83
+            ],
+            [
+              1687.5,
+              18.75
+            ],
+            [
+              515.6,
+              18.61
+            ],
+            [
+              1921.9,
+              17.0
+            ],
+            [
+              1875.0,
+              16.36
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1443,
+        "ground_truth": "Ball_007",
+        "predicted": "Ball_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.87,
+        "reasoning": "Envelope peak at 164.1 Hz falls within +17.9% of BSF (139.2 Hz), near the ±15% tolerance, suggesting ball defect modulation; MSCNN features provide primary diagnostic confidence.",
+        "raw_response": "{\"fault_type\": \"Ball_007\", \"matched_frequency_hz\": 139.2, \"observed_peak_hz\": 164.1, \"confidence\": 0.87, \"reasoning\": \"Envelope peak at 164.1 Hz falls within +17.9% of BSF (139.2 Hz), near the ±15% tolerance, suggesting ball defect modulation; MSCNN features provide primary diagnostic confidence.\"}",
+        "signal_features": {
+          "rms": 0.142731,
+          "peak": 0.445394,
+          "crest_factor": 3.121,
+          "kurtosis": 3.058,
+          "envelope_top5_peaks_hz": [
+            [
+              46.9,
+              64.9
+            ],
+            [
+              257.8,
+              41.46
+            ],
+            [
+              375.0,
+              37.67
+            ],
+            [
+              23.4,
+              31.67
+            ],
+            [
+              164.1,
+              29.07
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              632.8,
+              16.44
+            ],
+            [
+              1125.0,
+              15.18
+            ],
+            [
+              351.6,
+              11.63
+            ],
+            [
+              562.5,
+              11.61
+            ],
+            [
+              960.9,
+              11.03
+            ],
+            [
+              515.6,
+              10.99
+            ],
+            [
+              492.2,
+              9.98
+            ],
+            [
+              585.9,
+              9.89
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1548,
+        "ground_truth": "Ball_021",
+        "predicted": "Ball_021",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 1.0,
+        "reasoning": "Envelope peak at 140.6 Hz matches BSF (139.2 Hz) within 1.0% deviation, confirming ball defect with strong amplitude modulation evidence.",
+        "raw_response": "{\"fault_type\": \"Ball_021\", \"matched_frequency_hz\": 139.2, \"observed_peak_hz\": 140.6, \"confidence\": 1.00, \"reasoning\": \"Envelope peak at 140.6 Hz matches BSF (139.2 Hz) within 1.0% deviation, confirming ball defect with strong amplitude modulation evidence.\"}",
+        "signal_features": {
+          "rms": 0.16379,
+          "peak": 0.504015,
+          "crest_factor": 3.077,
+          "kurtosis": 2.846,
+          "envelope_top5_peaks_hz": [
+            [
+              46.9,
+              74.93
+            ],
+            [
+              164.1,
+              50.18
+            ],
+            [
+              281.2,
+              46.56
+            ],
+            [
+              257.8,
+              35.87
+            ],
+            [
+              140.6,
+              34.83
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              1101.6,
+              32.26
+            ],
+            [
+              1031.2,
+              23.47
+            ],
+            [
+              960.9,
+              20.6
+            ],
+            [
+              1078.1,
+              20.37
+            ],
+            [
+              164.1,
+              16.98
+            ],
+            [
+              351.6,
+              14.68
+            ],
+            [
+              1195.3,
+              12.78
+            ],
+            [
+              703.1,
+              12.76
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1599,
+        "ground_truth": "Ball_014",
+        "predicted": "Ball_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 1.0,
+        "reasoning": "Envelope peak at 140.6 Hz matches BSF (139.2 Hz) within 1.0% deviation, confirming ball defect with strong amplitude evidence.",
+        "raw_response": "{\"fault_type\": \"Ball_014\", \"matched_frequency_hz\": 139.2, \"observed_peak_hz\": 140.6, \"confidence\": 1.0, \"reasoning\": \"Envelope peak at 140.6 Hz matches BSF (139.2 Hz) within 1.0% deviation, confirming ball defect with strong amplitude evidence.\"}",
+        "signal_features": {
+          "rms": 0.108531,
+          "peak": 0.490663,
+          "crest_factor": 4.521,
+          "kurtosis": 4.457,
+          "envelope_top5_peaks_hz": [
+            [
+              93.8,
+              44.43
+            ],
+            [
+              46.9,
+              35.75
+            ],
+            [
+              140.6,
+              28.66
+            ],
+            [
+              304.7,
+              26.18
+            ],
+            [
+              328.1,
+              23.32
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              351.6,
+              46.97
+            ],
+            [
+              398.4,
+              22.1
+            ],
+            [
+              375.0,
+              21.51
+            ],
+            [
+              632.8,
+              17.09
+            ],
+            [
+              960.9,
+              16.41
+            ],
+            [
+              445.3,
+              15.09
+            ],
+            [
+              656.2,
+              13.9
+            ],
+            [
+              679.7,
+              13.64
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1673,
+        "ground_truth": "Ball_007",
+        "predicted": "Ball_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.999,
+        "reasoning": "Ball fault diagnosed with high confidence by MSCNN; expected BSF 139.2 Hz absent in envelope peaks, but sideband modulation patterns and high-frequency FFT peaks (1031.2, 1101.6 Hz) suggest ball defec",
+        "raw_response": "{\"fault_type\": \"Ball_007\", \"matched_frequency_hz\": 139.2, \"observed_peak_hz\": 0, \"confidence\": 0.999, \"reasoning\": \"Ball fault diagnosed with high confidence by MSCNN; expected BSF 139.2 Hz absent in envelope peaks, but sideband modulation patterns and high-frequency FFT peaks (1031.2, 1101.6 Hz) suggest ball defect signatures captured by learned features, relying on neural feature extraction.\"}",
+        "signal_features": {
+          "rms": 0.1402,
+          "peak": 0.451444,
+          "crest_factor": 3.22,
+          "kurtosis": 2.831,
+          "envelope_top5_peaks_hz": [
+            [
+              234.4,
+              37.23
+            ],
+            [
+              46.9,
+              33.85
+            ],
+            [
+              421.9,
+              27.78
+            ],
+            [
+              492.2,
+              27.46
+            ],
+            [
+              187.5,
+              26.79
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              1031.2,
+              18.43
+            ],
+            [
+              1101.6,
+              18.11
+            ],
+            [
+              351.6,
+              17.8
+            ],
+            [
+              703.1,
+              17.6
+            ],
+            [
+              632.8,
+              12.94
+            ],
+            [
+              960.9,
+              12.41
+            ],
+            [
+              679.7,
+              11.01
+            ],
+            [
+              492.2,
+              10.74
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1745,
+        "ground_truth": "Normal",
+        "predicted": "Normal",
+        "pcvr_violation": false,
+        "pcvr_reason": "Normal diagnosis",
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 1.0,
+        "reasoning": "No envelope or FFT peaks align with BPFO (105.9 Hz), BPFI (159.9 Hz), or BSF (139.2 Hz) within ±15%, confirming absence of bearing fault signatures consistent with the MSCNN's 100% Normal diagnosis.",
+        "raw_response": "{\"fault_type\": \"Normal\", \"matched_frequency_hz\": 0, \"observed_peak_hz\": 0, \"confidence\": 1.00, \"reasoning\": \"No envelope or FFT peaks align with BPFO (105.9 Hz), BPFI (159.9 Hz), or BSF (139.2 Hz) within ±15%, confirming absence of bearing fault signatures consistent with the MSCNN's 100% Normal diagnosis.\"}",
+        "signal_features": {
+          "rms": 0.064038,
+          "peak": 0.183999,
+          "crest_factor": 2.873,
+          "kurtosis": 2.631,
+          "envelope_top5_peaks_hz": [
+            [
+              187.5,
+              12.9
+            ],
+            [
+              257.8,
+              9.37
+            ],
+            [
+              117.2,
+              7.93
+            ],
+            [
+              304.7,
+              7.92
+            ],
+            [
+              140.6,
+              7.67
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              351.6,
+              35.17
+            ],
+            [
+              375.0,
+              18.25
+            ],
+            [
+              421.9,
+              17.1
+            ],
+            [
+              1054.7,
+              14.56
+            ],
+            [
+              960.9,
+              11.5
+            ],
+            [
+              398.4,
+              11.09
+            ],
+            [
+              539.1,
+              9.59
+            ],
+            [
+              468.8,
+              8.95
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1798,
+        "ground_truth": "OR_014",
+        "predicted": "OR_014",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.9975,
+        "reasoning": "No envelope peak within ±15% of BPFO (105.9 Hz); nearest peak at 164.1 Hz (~55% deviation) suggests possible harmonic or modulation, but primary outer race signature is absent. Diagnosis relies on hig",
+        "raw_response": "{\n  \"fault_type\": \"OR_014\",\n  \"matched_frequency_hz\": 105.9,\n  \"observed_peak_hz\": 0,\n  \"confidence\": 0.9975,\n  \"reasoning\": \"No envelope peak within ±15% of BPFO (105.9 Hz); nearest peak at 164.1 Hz (~55% deviation) suggests possible harmonic or modulation, but primary outer race signature is absent. Diagnosis relies on high-confidence MSCNN-LSTM-Attention features capturing subtle fault signatures beyond spectral peaks.\"\n}",
+        "signal_features": {
+          "rms": 0.139553,
+          "peak": 0.446437,
+          "crest_factor": 3.199,
+          "kurtosis": 3.173,
+          "envelope_top5_peaks_hz": [
+            [
+              164.1,
+              48.45
+            ],
+            [
+              210.9,
+              47.61
+            ],
+            [
+              46.9,
+              41.31
+            ],
+            [
+              375.0,
+              31.25
+            ],
+            [
+              187.5,
+              29.42
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              960.9,
+              20.29
+            ],
+            [
+              375.0,
+              12.74
+            ],
+            [
+              468.8,
+              12.07
+            ],
+            [
+              164.1,
+              11.66
+            ],
+            [
+              421.9,
+              11.4
+            ],
+            [
+              632.8,
+              11.0
+            ],
+            [
+              726.6,
+              10.95
+            ],
+            [
+              679.7,
+              9.97
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1836,
+        "ground_truth": "Ball_021",
+        "predicted": "Ball_021",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.92,
+        "reasoning": "Envelope peak at 140.6 Hz matches BSF (139.2 Hz) within 1.0% deviation, confirming ball defect modulation; high amplitude (194.79) supports strong impact signature.",
+        "raw_response": "{\"fault_type\": \"Ball_021\", \"matched_frequency_hz\": 139.2, \"observed_peak_hz\": 140.6, \"confidence\": 0.92, \"reasoning\": \"Envelope peak at 140.6 Hz matches BSF (139.2 Hz) within 1.0% deviation, confirming ball defect modulation; high amplitude (194.79) supports strong impact signature.\"}",
+        "signal_features": {
+          "rms": 0.5198,
+          "peak": 1.695209,
+          "crest_factor": 3.261,
+          "kurtosis": 3.245,
+          "envelope_top5_peaks_hz": [
+            [
+              23.4,
+              303.14
+            ],
+            [
+              140.6,
+              194.79
+            ],
+            [
+              46.9,
+              182.51
+            ],
+            [
+              70.3,
+              180.2
+            ],
+            [
+              234.4,
+              132.44
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              1242.2,
+              21.96
+            ],
+            [
+              164.1,
+              18.06
+            ],
+            [
+              1101.6,
+              17.78
+            ],
+            [
+              351.6,
+              16.7
+            ],
+            [
+              632.8,
+              16.44
+            ],
+            [
+              960.9,
+              16.31
+            ],
+            [
+              1125.0,
+              16.07
+            ],
+            [
+              1945.3,
+              15.8
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1839,
+        "ground_truth": "IR_021",
+        "predicted": "IR_021",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.9991,
+        "reasoning": "Envelope peak at 164.1 Hz is within 2.6% of BPFI (159.9 Hz), confirming inner race fault with high amplitude modulation energy.",
+        "raw_response": "{\"fault_type\": \"IR_021\", \"matched_frequency_hz\": 159.9, \"observed_peak_hz\": 164.1, \"confidence\": 0.9991, \"reasoning\": \"Envelope peak at 164.1 Hz is within 2.6% of BPFI (159.9 Hz), confirming inner race fault with high amplitude modulation energy.\"}",
+        "signal_features": {
+          "rms": 0.574944,
+          "peak": 2.352764,
+          "crest_factor": 4.092,
+          "kurtosis": 3.497,
+          "envelope_top5_peaks_hz": [
+            [
+              164.1,
+              263.61
+            ],
+            [
+              23.4,
+              221.68
+            ],
+            [
+              93.8,
+              211.33
+            ],
+            [
+              187.5,
+              202.79
+            ],
+            [
+              46.9,
+              163.23
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              445.3,
+              68.85
+            ],
+            [
+              1945.3,
+              41.49
+            ],
+            [
+              539.1,
+              40.39
+            ],
+            [
+              421.9,
+              40.07
+            ],
+            [
+              1734.4,
+              33.29
+            ],
+            [
+              1781.2,
+              33.0
+            ],
+            [
+              1476.6,
+              32.75
+            ],
+            [
+              1898.4,
+              31.92
+            ]
+          ]
+        }
+      },
+      {
+        "sample": 1846,
+        "ground_truth": "Ball_007",
+        "predicted": "Ball_007",
+        "pcvr_violation": false,
+        "pcvr_reason": null,
+        "ceea_correct_family": true,
+        "ceea_correct_severity": true,
+        "ceea_causal_chain_valid": false,
+        "confidence": 0.9989,
+        "reasoning": "Envelope peak at 140.6 Hz matches BSF (139.2 Hz) within 1.0% deviation, confirming ball defect modulation.",
+        "raw_response": "{\"fault_type\": \"Ball_007\", \"matched_frequency_hz\": 139.2, \"observed_peak_hz\": 140.6, \"confidence\": 0.9989, \"reasoning\": \"Envelope peak at 140.6 Hz matches BSF (139.2 Hz) within 1.0% deviation, confirming ball defect modulation.\"}",
+        "signal_features": {
+          "rms": 0.153035,
+          "peak": 0.550953,
+          "crest_factor": 3.6,
+          "kurtosis": 3.299,
+          "envelope_top5_peaks_hz": [
+            [
+              70.3,
+              67.05
+            ],
+            [
+              234.4,
+              50.5
+            ],
+            [
+              93.8,
+              48.15
+            ],
+            [
+              117.2,
+              31.97
+            ],
+            [
+              140.6,
+              31.56
+            ]
+          ],
+          "spectrum_top8_peaks_hz": [
+            [
+              351.6,
+              22.63
+            ],
+            [
+              960.9,
+              21.31
+            ],
+            [
+              1101.6,
+              17.54
+            ],
+            [
+              726.6,
+              17.35
+            ],
+            [
+              1078.1,
+              16.74
+            ],
+            [
+              1031.2,
+              15.58
+            ],
+            [
+              539.1,
+              12.85
+            ],
+            [
+              492.2,
+              11.36
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}
