@@ -1,4 +1,4 @@
-# PEP: A Perception-Evaluation-Planning Neuro-Symbolic Expert System for Servo Motor Bearing Fault Diagnosis
+# A Neuro-Symbolic Expert System with Physics-Guided Hallucination Suppression for Servo Motor Fault Diagnosis
 
 Official open-source implementation of the PEP neuro-symbolic architecture for bearing fault diagnosis using vibration signals. This repository contains the complete code to reproduce the **public benchmark (CWRU)** experiments reported in the paper.
 
