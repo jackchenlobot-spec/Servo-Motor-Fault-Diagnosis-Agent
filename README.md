@@ -109,17 +109,7 @@ Evaluates three model architectures by calling an LLM API:
 
 Model D achieves a **95.9% PCVR reduction** over Model B. Residual PCVR violations in Model D correspond to perception layer misclassifications, confirming that PCVR directly tracks perception errors.
 
-> **Reproducibility Notice (Updated 2026-06-01):** All training scripts now enforce **deterministic random seeding** (seed=42). Previous results showed up to 5 percentage points of run-to-run variance without seed control. The current deterministic results are:
-> 
-> | Model | Test Accuracy | Macro-F1 |
-> |-------|--------------|----------|
-> | 1D-ResNet | 99.95% | 99.95% |
-> | MSCNN-Attention (w/o LSTM) | 100.00% | 100.00% |
-> | MSCNN-LSTM-Attention (Ours) | 99.84% | 99.84% |
->
-> To reproduce: `python preprocess.py && python train.py --model all --seed 42`
->
-> The MSCNN-Attention ablation reaching 100% with seed=42 (vs. 95.09% in a non-seeded run) demonstrates that the CWRU benchmark's clean laboratory conditions provide limited discriminative difficulty for modern architectures. The LSTM module's critical value emerges under the noisy, non-stationary conditions of the proprietary industrial platform (where removing LSTM causes 16.86% Macro-Recall collapse). See `results/cwru_deterministic_seed42_results.json` for full details.
+
 
 ### 5. Fine-Tuning (Reference Implementation)
 
