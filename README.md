@@ -161,8 +161,7 @@ If you use this code in your research, please cite:
 
 ```bibtex
 @article{pep-bearing-eswa,
-  title={PEP: A Perception-Evaluation-Planning Neuro-Symbolic Expert System
-         for Servo Motor Bearing Fault Diagnosis},
+  title={A Neuro-Symbolic Expert System with Physics-Guided Hallucination Suppression for Servo Motor Fault Diagnosis},
   author={},
   journal={Expert Systems with Applications},
   year={},
