@@ -145,19 +145,6 @@ python eval_spindle_qwen.py --num-samples 50 --api-base http://localhost:8000/v1
 | BSF | 139.2 Hz |
 | FTF | 11.8 Hz |
 
-## Citation
-
-If you use this code in your research, please cite:
-
-```bibtex
-@article{pep-bearing-eswa,
-  title={A Neuro-Symbolic Expert System with Physics-Guided Hallucination Suppression for Servo Motor Fault Diagnosis},
-  author={},
-  journal={Expert Systems with Applications},
-  year={},
-  doi={}
-}
-```
 
 ## Acknowledgments
 
