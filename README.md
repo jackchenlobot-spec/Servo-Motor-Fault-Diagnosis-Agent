@@ -1,4 +1,4 @@
-# A Neuro-Symbolic Expert System with Physics-Guided Hallucination Suppression for Servo Motor Fault Diagnosis
+#A Physics-Guided Neuro-Symbolic Agent Framework for Servo Motor Fault Diagnosis with Hallucination Suppression
 
 Official open-source implementation of the PEP neuro-symbolic architecture for bearing fault diagnosis using vibration signals. This repository contains the complete code to reproduce the **public benchmark (CWRU)** experiments reported in the paper.
 
@@ -145,19 +145,7 @@ python eval_spindle_qwen.py --num-samples 50 --api-base http://localhost:8000/v1
 | BSF | 139.2 Hz |
 | FTF | 11.8 Hz |
 
-## Citation
 
-If you use this code in your research, please cite:
-
-```bibtex
-@article{pep-bearing-eswa,
-  title={A Neuro-Symbolic Expert System with Physics-Guided Hallucination Suppression for Servo Motor Fault Diagnosis},
-  author={},
-  journal={Expert Systems with Applications},
-  year={},
-  doi={}
-}
-```
 
 ## Acknowledgments
 
